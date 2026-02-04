@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Vision - GogoTech Nexus</title>
+    <meta name="description" content="Discover GogoTech Nexus's vision for building Africa's tech future through innovation, security, and community impact.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="vision.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+</head>
+<body>
+    <!-- 3D Background -->
+    <canvas id="threeCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Innovating for Africa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item active">Vision</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="portfolio.html" class="nav-item">Portfolio</a>
+                <a href="products.html" class="nav-item">Products</a>
+                <a href="invest.html" class="nav-item">Invest</a>
+                <a href="team.html" class="nav-item">Team</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="donate.html" class="btn-support">
+                        <i class="fas fa-heart"></i>
+                        Support Us
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Vision Hero -->
+    <section class="vision-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Building Africa's <span class="gradient-text">Tech Future</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Our vision is to create a technology ecosystem that empowers African businesses, 
+                    protects digital assets, and creates opportunities for the next generation.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>5</h3>
+                        <p>Year Vision</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Jobs to Create</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>10,000+</h3>
+                        <p>Lives to Impact</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>KES 50M</h3>
+                        <p>Revenue Target</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+        <div class="container">
+            <div class="mission-grid">
+                <div class="mission-content">
+                    <h2>Our <span class="gradient-text">Mission</span></h2>
+                    <p>
+                        To empower African businesses and communities through accessible, secure, 
+                        and innovative technology solutions that solve real-world problems.
+                    </p>
+                    <p>
+                        We believe that technology should be a tool for empowerment, not a barrier. 
+                        Our mission is to bridge the digital divide by creating solutions that are 
+                        affordable, user-friendly, and designed specifically for African contexts.
+                    </p>
+                    <div class="mission-values">
+                        <div class="value-item">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Community First</h4>
+                            <p>Solutions built for and with communities</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Security by Design</h4>
+                            <p>Every solution starts with security</p>
+                        </div>
+                        <div class="value-item">
+                            <i class="fas fa-leaf"></i>
+                            <h4>Sustainable Growth</h4>
+                            <p>Building for long-term impact</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="mission-visual">
+                    <div class="vision-timeline">
+                        <div class="timeline-item active">
+                            <div class="timeline-year">2024</div>
+                            <div class="timeline-content">
+                                <h4>Establishment & Growth</h4>
+                                <ul>
+                                    <li>Launch 3 new products</li>
+                                    <li>Build team of 5+ professionals</li>
+                                    <li>Secure first round of funding</li>
+                                    <li>Establish Nairobi HQ</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2025</div>
+                            <div class="timeline-content">
+                                <h4>Expansion Phase</h4>
+                                <ul>
+                                    <li>Expand to 3 East African countries</li>
+                                    <li>Launch cybersecurity academy</li>
+                                    <li>Grow team to 15+ members</li>
+                                    <li>Reach 100+ business clients</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2026</div>
+                            <div class="timeline-content">
+                                <h4>Market Leadership</h4>
+                                <ul>
+                                    <li>Become top cybersecurity provider in Kenya</li>
+                                    <li>Launch franchise model</li>
+                                    <li>Secure Series A funding</li>
+                                    <li>Impact 10,000+ lives</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pillars of Vision -->
+    <section class="pillars-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Strategic Pillars</span></h2>
+                <p class="section-subtitle">The four pillars that guide everything we do</p>
+            </div>
+            
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity Excellence</h3>
+                    <p>
+                        Building Africa's most trusted cybersecurity solutions provider, 
+                        focused on protecting businesses from evolving digital threats.
+                    </p>
+                    <div class="pillar-goals">
+                        <h4>Key Goals:</h4>
+                        <ul>
+                            <li>Launch SecureFlow CMS (2024)</li>
+                            <li>Establish cybersecurity training academy (2025)</li>
+                            <li>Partner with international security firms (2026)</li>
+                            <li>Certify 500+ cybersecurity professionals (2027)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Connectivity Solutions</h3>
+                    <p>
+                        Making reliable, affordable internet access available to every 
+                        business and community across East Africa.
+                    </p>
+                    <div class="pillar-goals">
+                        <h4>Key Goals:</h4>
+                        <ul>
+                            <li>Deploy 100+ Wi-Fi hotspots (2024)</li>
+                            <li>Launch rural connectivity initiative (2025)</li>
+                            <li>Partner with major ISPs (2026)</li>
+                            <li>Connect 1,000+ businesses (2027)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Tech Education</h3>
+                    <p>
+                        Training the next generation of African tech talent through 
+                        practical, hands-on programs and apprenticeships.
+                    </p>
+                    <div class="pillar-goals">
+                        <h4>Key Goals:</h4>
+                        <ul>
+                            <li>Launch online learning platform (2024)</li>
+                            <li>Establish physical training centers (2025)</li>
+                            <li>Partner with universities (2026)</li>
+                            <li>Train 5,000+ students (2027)</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="pillar-card">
+                    <div class="pillar-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>
+                        Using technology to solve real community problems and create 
+                        sustainable economic opportunities.
+                    </p>
+                    <div class="pillar-goals">
+                        <h4>Key Goals:</h4>
+                        <ul>
+                            <li>Launch JiraniPay for local businesses (2024)</li>
+                            <li>Establish tech hubs in underserved areas (2025)</li>
+                            <li>Create 100+ tech jobs (2026)</li>
+                            <li>Impact 50,000+ lives (2027)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Goals -->
+    <section class="impact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Impact Goals</span></h2>
+                <p class="section-subtitle">Measurable targets for social and economic impact</p>
+            </div>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-number">
+                        <h3>1,000+</h3>
+                    </div>
+                    <h4>Businesses Empowered</h4>
+                    <p>Providing technology solutions to small and medium enterprises across East Africa.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 15%"></div>
+                        <span>15% achieved</span>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-number">
+                        <h3>5,000+</h3>
+                    </div>
+                    <h4>Tech Talents Trained</h4>
+                    <p>Creating employment opportunities through skills development programs.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 5%"></div>
+                        <span>5% achieved</span>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-number">
+                        <h3>50,000+</h3>
+                    </div>
+                    <h4>Lives Impacted</h4>
+                    <p>Through digital access, employment, and community development initiatives.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 2%"></div>
+                        <span>2% achieved</span>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-number">
+                        <h3>100+</h3>
+                    </div>
+                    <h4>Tech Jobs Created</h4>
+                    <p>Building a sustainable tech ecosystem with employment opportunities.</p>
+                    <div class="progress-bar">
+                        <div class="progress" style="width: 3%"></div>
+                        <span>3% achieved</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="impact-roadmap">
+                <h3>5-Year Impact Roadmap</h3>
+                <div class="roadmap-visual">
+                    <div class="roadmap-phase">
+                        <div class="phase-year">2024</div>
+                        <div class="phase-content">
+                            <h4>Foundation & Proof of Concept</h4>
+                            <ul>
+                                <li>Establish core team</li>
+                                <li>Launch first 3 products</li>
+                                <li>Secure initial funding</li>
+                                <li>Build client base</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-phase">
+                        <div class="phase-year">2025</div>
+                        <div class="phase-content">
+                            <h4>Growth & Expansion</h4>
+                            <ul>
+                                <li>Expand to Uganda & Tanzania</li>
+                                <li>Launch training academy</li>
+                                <li>Grow team to 15+</li>
+                                <li>Secure Series A</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-phase">
+                        <div class="phase-year">2026</div>
+                        <div class="phase-content">
+                            <h4>Market Leadership</h4>
+                            <ul>
+                                <li>Become regional leader</li>
+                                <li>Launch franchise model</li>
+                                <li>Expand product line</li>
+                                <li>Establish R&D center</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="roadmap-phase">
+                        <div class="phase-year">2027-2028</div>
+                        <div class="phase-content">
+                            <h4>Sustainable Impact</h4>
+                            <ul>
+                                <li>Scale across Africa</li>
+                                <li>Launch social impact fund</li>
+                                <li>Establish tech innovation hub</li>
+                                <li>IPO preparation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Core Values</span></h2>
+                <p class="section-subtitle">The principles that guide our decisions and actions</p>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3>Innovation with Purpose</h3>
+                    <p>We don't innovate for innovation's sake. Every solution we build must solve a real problem for real people.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security First</h3>
+                    <p>Security is not an add-on; it's the foundation of everything we build. We protect what matters most.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>We measure success not just in profits, but in lives improved and opportunities created.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Continuous Learning</h3>
+                    <p>We embrace growth, learning from both successes and failures to constantly improve.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Integrity Always</h3>
+                    <p>We do what's right, even when no one is watching. Our word is our bond.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Excellence in Execution</h3>
+                    <p>Good enough never is. We strive for excellence in everything we do, from code to customer service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Our Vision CTA -->
+    <section class="join-vision">
+        <div class="container">
+            <div class="join-card">
+                <div class="join-content">
+                    <h2>Join Our Vision</h2>
+                    <p>
+                        We're building something bigger than a company. We're building a movement 
+                        to transform Africa through technology. Join us on this journey.
+                    </p>
+                    
+                    <div class="join-options">
+                        <div class="join-option">
+                            <i class="fas fa-briefcase"></i>
+                            <h4>Work With Us</h4>
+                            <p>Join our team and help build Africa's tech future.</p>
+                            <a href="team.html#careers" class="btn-primary">View Careers</a>
+                        </div>
+                        
+                        <div class="join-option">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Partner With Us</h4>
+                            <p>Strategic partnerships for greater impact.</p>
+                            <a href="contact.html" class="btn-secondary">Become a Partner</a>
+                        </div>
+                        
+                        <div class="join-option">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Invest in Our Future</h4>
+                            <p>Help us scale our impact with strategic investment.</p>
+                            <a href="invest.html" class="btn-tertiary">Investment Opportunities</a>
+                        </div>
+                        
+                        <div class="join-option">
+                            <i class="fas fa-heart"></i>
+                            <h4>Support Our Mission</h4>
+                            <p>Every contribution helps us reach more people.</p>
+                            <a href="donate.html" class="btn-support">Support Us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Building Africa's Tech Future</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        A Kenyan technology company focused on creating innovative solutions 
+                        that solve real African problems through technology.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="vision.html">Company Vision</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="cookies.html">Cookie Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates on our products and services.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <p class="newsletter-note">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+                    <p>Registered in Kenya. Company No. ABC123456</p>
+                </div>
+                
+                <div class="footer-bottom-right">
+                    <div class="payment-methods">
+                        <span>We Accept:</span>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>M-Pesa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="vision.js"></script>
+    <script src="three-scene.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Initialize mobile menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+            
+            // Timeline animation
+            const timelineItems = document.querySelectorAll('.timeline-item');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animated');
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            timelineItems.forEach(item => observer.observe(item));
+            
+            // Progress bar animation
+            const progressBars = document.querySelectorAll('.progress');
+            const progressObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const width = entry.target.style.width;
+                        entry.target.style.width = '0%';
+                        setTimeout(() => {
+                            entry.target.style.width = width;
+                        }, 300);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            progressBars.forEach(bar => progressObserver.observe(bar));
+        });
+    </script>
+</body>
+</html>

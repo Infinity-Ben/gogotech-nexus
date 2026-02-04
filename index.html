@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GogoTech Nexus - Building Tomorrow's Solutions Today</title>
+    <meta name="description" content="GogoTech Nexus: A Kenyan tech company building innovative solutions in cybersecurity, software development, and digital transformation.">
+    <meta name="keywords" content="tech company Kenya, cybersecurity, software development, Nairobi tech, Benson Gogo">
+    
+    <!-- Open Graph / Social Media Meta Tags -->
+    <meta property="og:title" content="GogoTech Nexus - Innovative Tech Solutions">
+    <meta property="og:description" content="Building secure, scalable tech solutions for Africa and beyond.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://gogotechnexus.com">
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+    
+    <!-- Styles & Fonts -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    
+    <!-- Chart.js for metrics -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- 3D Background -->
+    <canvas id="threeCanvas"></canvas>
+    
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-content">
+            <div class="loading-cube">
+                <div class="cube-face front">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="cube-face back">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="cube-face right">
+                    <i class="fas fa-wifi"></i>
+                </div>
+                <div class="cube-face left">
+                    <i class="fas fa-database"></i>
+                </div>
+                <div class="cube-face top">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="cube-face bottom">
+                    <i class="fas fa-bolt"></i>
+                </div>
+            </div>
+            <div class="loading-text">
+                <h3>Initializing GogoTech Nexus</h3>
+                <p>Building tomorrow's solutions today...</p>
+                <div class="loading-progress">
+                    <div class="progress-bar"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Innovating for Africa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#vision" class="nav-item">Vision</a>
+                <a href="#services" class="nav-item">Services</a>
+                <a href="#portfolio" class="nav-item">Portfolio</a>
+                <a href="#products" class="nav-item">Products</a>
+                <a href="#invest" class="nav-item">Invest</a>
+                <a href="#contact" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="donate.html" class="btn-support">
+                        <i class="fas fa-heart"></i>
+                        Support Us
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="company-hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Building the Future</span>
+                    of African Technology
+                </h1>
+                
+                <p class="hero-subtitle">
+                    GogoTech Nexus is a Kenyan tech company specializing in 
+                    <span class="highlight">cybersecurity</span>, 
+                    <span class="highlight">software development</span>, and 
+                    <span class="highlight">digital transformation</span> 
+                    solutions for businesses across Africa.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 data-count="15">0</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 data-count="3">0</h3>
+                        <p>Active Products</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 data-count="25">0</h3>
+                        <p>Satisfied Clients</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 data-count="2">0</h3>
+                        <p>Years Innovating</p>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="#contact" class="btn-primary btn-lg">
+                        <i class="fas fa-rocket"></i>
+                        Start Your Project
+                    </a>
+                    <a href="#vision" class="btn-secondary btn-lg">
+                        <i class="fas fa-eye"></i>
+                        View Our Vision
+                    </a>
+                    <a href="donate.html" class="btn-tertiary btn-lg">
+                        <i class="fas fa-hands-helping"></i>
+                        Support Our Mission
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="floating-devices">
+                    <div class="device phone">
+                        <div class="screen">
+                            <div class="app-preview">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>GT Wi-Fi App</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="device laptop">
+                        <div class="screen">
+                            <div class="app-preview">
+                                <i class="fas fa-laptop-code"></i>
+                                <span>Admin Dashboard</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="device server">
+                        <div class="screen">
+                            <div class="app-preview">
+                                <i class="fas fa-server"></i>
+                                <span>Secure Cloud</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision Preview -->
+    <section id="vision" class="section vision-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Our <span class="gradient-text">Vision</span>
+                </h2>
+                <p class="section-subtitle">
+                    Building a technology ecosystem that empowers African businesses
+                </p>
+            </div>
+            
+            <div class="vision-grid">
+                <div class="vision-card">
+                    <div class="vision-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity First</h3>
+                    <p>Building secure foundations for digital transformation with African context in mind.</p>
+                    <a href="vision.html#security" class="btn-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="vision-card">
+                    <div class="vision-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Connectivity Solutions</h3>
+                    <p>Affordable, reliable internet access solutions for businesses and communities.</p>
+                    <a href="vision.html#connectivity" class="btn-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="vision-card">
+                    <div class="vision-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Tech Education</h3>
+                    <p>Training the next generation of African tech talent through practical programs.</p>
+                    <a href="vision.html#education" class="btn-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="vision-card">
+                    <div class="vision-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>Technology solutions that solve real African problems and create opportunities.</p>
+                    <a href="vision.html#community" class="btn-link">
+                        Learn More <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section id="services" class="section services-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Our <span class="gradient-text">Services</span>
+                </h2>
+                <p class="section-subtitle">
+                    Professional tech solutions for businesses of all sizes
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3>Cybersecurity Solutions</h3>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Security Audits & Penetration Testing</li>
+                            <li><i class="fas fa-check"></i> Network Security Configuration</li>
+                            <li><i class="fas fa-check"></i> Data Protection Strategies</li>
+                            <li><i class="fas fa-check"></i> Employee Security Training</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price">From KES 25,000</span>
+                            <a href="services.html#security" class="btn-primary">
+                                Get Protected
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card featured">
+                    <div class="service-badge">Most Popular</div>
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Custom Software Development</h3>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Web & Mobile Applications</li>
+                            <li><i class="fas fa-check"></i> Business Management Systems</li>
+                            <li><i class="fas fa-check"></i> E-commerce Solutions</li>
+                            <li><i class="fas fa-check"></i> API Development & Integration</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price">Custom Pricing</span>
+                            <a href="services.html#development" class="btn-primary">
+                                Start Project
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon">
+                            <i class="fas fa-wifi"></i>
+                        </div>
+                        <h3>Wi-Fi Solutions</h3>
+                    </div>
+                    <div class="service-body">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Voucher-based Hotspot Systems</li>
+                            <li><i class="fas fa-check"></i> Business Wi-Fi Setup</li>
+                            <li><i class="fas fa-check"></i> Network Monitoring & Management</li>
+                            <li><i class="fas fa-check"></i> Guest Network Solutions</li>
+                        </ul>
+                        <div class="service-price">
+                            <span class="price">From KES 50,000</span>
+                            <a href="services.html#wifi" class="btn-primary">
+                                Get Connected
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Preview -->
+    <section id="portfolio" class="section portfolio-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Featured <span class="gradient-text">Projects</span>
+                </h2>
+                <p class="section-subtitle">
+                    Real solutions we've built for real clients
+                </p>
+            </div>
+            
+            <div class="portfolio-grid">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+            
+            <div class="section-cta">
+                <a href="portfolio.html" class="btn-secondary">
+                    <i class="fas fa-briefcase"></i>
+                    View Full Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Preview -->
+    <section id="products" class="section products-preview">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Our <span class="gradient-text">Products</span>
+                </h2>
+                <p class="section-subtitle">
+                    Innovative solutions we're building for the market
+                </p>
+            </div>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-status">Live</div>
+                    <div class="product-image">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>GogoTech Wi-Fi System</h3>
+                        <p>Voucher-based internet access solution for businesses and institutions.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Easy Setup</span>
+                            <span><i class="fas fa-check"></i> M-Pesa Integration</span>
+                            <span><i class="fas fa-check"></i> Real-time Analytics</span>
+                        </div>
+                        <a href="products.html#wifi" class="btn-primary">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-status">In Development</div>
+                    <div class="product-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>SecureFlow CMS</h3>
+                        <p>Security-focused content management system for Kenyan businesses.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Built-in Security</span>
+                            <span><i class="fas fa-check"></i> Localized Features</span>
+                            <span><i class="fas fa-check"></i> Affordable Pricing</span>
+                        </div>
+                        <a href="products.html#secureflow" class="btn-primary">
+                            Coming Soon
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="product-card">
+                    <div class="product-status">Planning</div>
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <h3>JiraniPay</h3>
+                        <p>Localized mobile payment solution for community businesses.</p>
+                        <div class="product-features">
+                            <span><i class="fas fa-check"></i> Offline Support</span>
+                            <span><i class="fas fa-check"></i> USSD Integration</span>
+                            <span><i class="fas fa-check"></i> Zero Transaction Fees</span>
+                        </div>
+                        <a href="products.html#jiranipay" class="btn-primary">
+                            View Roadmap
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment/Support CTA -->
+    <section id="invest" class="section invest-cta">
+        <div class="container">
+            <div class="invest-card">
+                <div class="invest-content">
+                    <h2>Join Our Journey</h2>
+                    <p>Help us build technology solutions that transform communities across Africa.</p>
+                    
+                    <div class="invest-options">
+                        <div class="option">
+                            <i class="fas fa-donate"></i>
+                            <h4>One-time Donation</h4>
+                            <p>Support our development efforts</p>
+                            <a href="donate.html" class="btn-primary">Donate Now</a>
+                        </div>
+                        
+                        <div class="option">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Become a Partner</h4>
+                            <p>Strategic partnerships & collaborations</p>
+                            <a href="invest.html" class="btn-secondary">Partner With Us</a>
+                        </div>
+                        
+                        <div class="option">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Invest in Growth</h4>
+                            <p>Equity investment opportunities</p>
+                            <a href="invest.html#equity" class="btn-tertiary">View Pitch</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="invest-metrics">
+                    <h3>Our Growth Metrics</h3>
+                    <div class="metric-chart">
+                        <canvas id="growthChart"></canvas>
+                    </div>
+                    <div class="metric-stats">
+                        <div class="metric">
+                            <h4>KES 500,000</h4>
+                            <p>Revenue Target 2024</p>
+                        </div>
+                        <div class="metric">
+                            <h4>50+</h4>
+                            <p>Clients Target</p>
+                        </div>
+                        <div class="metric">
+                            <h4>5</h4>
+                            <p>Team Members Goal</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Get In <span class="gradient-text">Touch</span>
+                </h2>
+                <p class="section-subtitle">
+                    Let's build something amazing together
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>bensongogok@gmail.com</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <h3>Phone/WhatsApp</h3>
+                        <p>+254 707 065 115</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h3>Location</h3>
+                        <p>Nairobi, Kenya</p>
+                        <p class="small">Serving clients across East Africa</p>
+                    </div>
+                    
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>Business Hours</h3>
+                        <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        <p>Sat: 10:00 AM - 2:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="contact-form-card">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="company">Company (Optional)</label>
+                            <input type="text" id="company" placeholder="Your Company Name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interested In</label>
+                            <select id="service">
+                                <option value="">Select a service</option>
+                                <option value="security">Cybersecurity</option>
+                                <option value="development">Software Development</option>
+                                <option value="wifi">Wi-Fi Solutions</option>
+                                <option value="consulting">Tech Consulting</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" placeholder="Tell us about your project..." rows="5"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Estimated Budget (KES)</label>
+                            <select id="budget">
+                                <option value="">Select budget range</option>
+                                <option value="0-50000">0 - 50,000</option>
+                                <option value="50000-200000">50,000 - 200,000</option>
+                                <option value="200000-500000">200,000 - 500,000</option>
+                                <option value="500000+">500,000+</option>
+                            </select>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Building Africa's Tech Future</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        A Kenyan technology company focused on creating innovative solutions 
+                        that solve real African problems through technology.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="vision.html">Company Vision</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="products.html">Products</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="cookies.html">Cookie Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates on our products and services.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <p class="newsletter-note">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+                    <p>Registered in Kenya. Company No. +254707065115</p>
+                </div>
+                
+                <div class="footer-bottom-right">
+                    <div class="payment-methods">
+                        <span>We Accept:</span>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>M-Pesa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals & Overlays -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('projectModal')">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="projectModalContent">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Toast -->
+    <div class="toast" id="successToast">
+        <div class="toast-content">
+            <i class="fas fa-check-circle"></i>
+            <span>Message sent successfully!</span>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="three-scene.js"></script>
+    <script src="company-data.js"></script>
+    <script>
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeCompanyWebsite();
+        });
+    </script>
+</body>
+</html>

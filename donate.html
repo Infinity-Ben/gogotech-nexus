@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support GogoTech Nexus - Donate & Invest</title>
+    <link rel="stylesheet" href="donate.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation (same as main page) -->
+    <nav class="company-nav">
+        <!-- Copy navigation from index.html -->
+    </nav>
+
+    <!-- Donation Hero -->
+    <section class="donation-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Support Our Mission</h1>
+                <p class="subtitle">Help us build technology solutions that transform communities across Africa</p>
+                
+                <div class="impact-stats">
+                    <div class="impact-stat">
+                        <h3>KES 500,000</h3>
+                        <p>Raised So Far</p>
+                    </div>
+                    <div class="impact-stat">
+                        <h3>150+</h3>
+                        <p>Supporters</p>
+                    </div>
+                    <div class="impact-stat">
+                        <h3>3</h3>
+                        <p>Projects Funded</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Support Us -->
+    <section class="why-support">
+        <div class="container">
+            <h2>Why Support GogoTech Nexus?</h2>
+            
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Clear Mission</h3>
+                    <p>We're building practical tech solutions that solve real African problems.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Proven Track Record</h3>
+                    <p>We've successfully delivered 15+ projects with 95% client satisfaction.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Community Impact</h3>
+                    <p>Our solutions create jobs and opportunities in local communities.</p>
+                </div>
+                
+                <div class="reason-card">
+                    <div class="reason-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Transparent Operations</h3>
+                    <p>We provide regular updates on how funds are used and impact created.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Options -->
+    <section class="donation-options">
+        <div class="container">
+            <h2>Ways to Support</h2>
+            
+            <div class="options-grid">
+                <!-- One-time Donation -->
+                <div class="option-card">
+                    <div class="option-header">
+                        <div class="option-icon">
+                            <i class="fas fa-gift"></i>
+                        </div>
+                        <h3>One-time Donation</h3>
+                    </div>
+                    <div class="option-body">
+                        <p>Make a single donation to support our current projects.</p>
+                        
+                        <div class="preset-amounts">
+                            <button class="amount-btn" data-amount="500">KES 500</button>
+                            <button class="amount-btn" data-amount="1000">KES 1,000</button>
+                            <button class="amount-btn" data-amount="5000">KES 5,000</button>
+                            <button class="amount-btn" data-amount="custom">Custom</button>
+                        </div>
+                        
+                        <div class="custom-amount">
+                            <input type="number" id="customAmount" placeholder="Enter amount (KES)">
+                        </div>
+                        
+                        <div class="payment-methods">
+                            <h4>Payment Methods:</h4>
+                            <div class="method-options">
+                                <label class="method-option">
+                                    <input type="radio" name="method" value="mpesa" checked>
+                                    <div class="method-content">
+                                        <i class="fas fa-mobile-alt"></i>
+                                        <span>M-Pesa</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="method-option">
+                                    <input type="radio" name="method" value="paypal">
+                                    <div class="method-content">
+                                        <i class="fab fa-paypal"></i>
+                                        <span>PayPal</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="method-option">
+                                    <input type="radio" name="method" value="card">
+                                    <div class="method-content">
+                                        <i class="fas fa-credit-card"></i>
+                                        <span>Card</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-primary donate-btn">
+                            <i class="fas fa-donate"></i>
+                            Donate Now
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Monthly Support -->
+                <div class="option-card featured">
+                    <div class="option-badge">Most Impactful</div>
+                    <div class="option-header">
+                        <div class="option-icon">
+                            <i class="fas fa-calendar-check"></i>
+                        </div>
+                        <h3>Monthly Support</h3>
+                    </div>
+                    <div class="option-body">
+                        <p>Become a monthly supporter and help us plan for the future.</p>
+                        
+                        <div class="tier-options">
+                            <div class="tier-option">
+                                <h4>Supporter</h4>
+                                <div class="tier-price">KES 1,000<span>/month</span></div>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Monthly updates</li>
+                                    <li><i class="fas fa-check"></i> Supporter badge</li>
+                                    <li><i class="fas fa-check"></i> Early access to betas</li>
+                                </ul>
+                                <button class="btn-primary tier-select" data-tier="supporter">
+                                    Select Tier
+                                </button>
+                            </div>
+                            
+                            <div class="tier-option">
+                                <h4>Champion</h4>
+                                <div class="tier-price">KES 5,000<span>/month</span></div>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> All Supporter benefits</li>
+                                    <li><i class="fas fa-check"></i> Quarterly reports</li>
+                                    <li><i class="fas fa-check"></i> Advisory input</li>
+                                    <li><i class="fas fa-check"></i> Recognition on website</li>
+                                </ul>
+                                <button class="btn-primary tier-select" data-tier="champion">
+                                    Select Tier
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project Sponsorship -->
+                <div class="option-card">
+                    <div class="option-header">
+                        <div class="option-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Project Sponsorship</h3>
+                    </div>
+                    <div class="option-body">
+                        <p>Sponsor a specific project and see direct impact.</p>
+                        
+                        <div class="project-options">
+                            <div class="project-option">
+                                <h4>JiraniPay Development</h4>
+                                <div class="project-target">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 25%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        KES 500,000 / KES 2,000,000
+                                    </div>
+                                </div>
+                                <button class="btn-secondary sponsor-project" data-project="jiranipay">
+                                    Sponsor This Project
+                                </button>
+                            </div>
+                            
+                            <div class="project-option">
+                                <h4>Cybersecurity Lab</h4>
+                                <div class="project-target">
+                                    <div class="progress-bar">
+                                        <div class="progress" style="width: 10%"></div>
+                                    </div>
+                                    <div class="progress-text">
+                                        KES 100,000 / KES 1,000,000
+                                    </div>
+                                </div>
+                                <button class="btn-secondary sponsor-project" data-project="cyberlab">
+                                    Sponsor This Project
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="container">
+            <h2>Your Impact</h2>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-image" style="background: linear-gradient(135deg, #0066ff, #00d4ff);">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>KES 50,000</h3>
+                        <p>Provides Wi-Fi access for a small business for 6 months</p>
+                        <div class="impact-details">
+                            <span><i class="fas fa-users"></i> 500+ users served</span>
+                            <span><i class="fas fa-calendar"></i> 6 months access</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-image" style="background: linear-gradient(135deg, #7b61ff, #a991ff);">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>KES 100,000</h3>
+                        <p>Sponsors cybersecurity training for 10 students</p>
+                        <div class="impact-details">
+                            <span><i class="fas fa-user-graduate"></i> 10 students trained</span>
+                            <span><i class="fas fa-certificate"></i> Industry certification</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="impact-card">
+                    <div class="impact-image" style="background: linear-gradient(135deg, #2ed573, #7bed9f);">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="impact-content">
+                        <h3>KES 250,000</h3>
+                        <p>Funds development of a new product feature</p>
+                        <div class="impact-details">
+                            <span><i class="fas fa-rocket"></i> New feature launch</span>
+                            <span><i class="fas fa-download"></i> 1,000+ downloads</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="impact-stories">
+                <h3>Success Stories</h3>
+                <div class="stories-grid">
+                    <div class="story-card">
+                        <p>"Thanks to GogoTech Nexus, our cyber cafe now has a reliable Wi-Fi system that generates extra revenue. The support has been amazing!"</p>
+                        <div class="story-author">
+                            <strong>John M.</strong>
+                            <span>Cyber Cafe Owner, Nairobi</span>
+                        </div>
+                    </div>
+                    
+                    <div class="story-card">
+                        <p>"The student management system transformed how we handle records at our school. It's efficient, easy to use, and affordable."</p>
+                        <div class="story-author">
+                            <strong>Sarah K.</strong>
+                            <span>School Administrator, Mombasa</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How will my donation be used?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All donations are used to fund our projects, pay our developers, and cover operational costs. We provide transparent quarterly reports to all supporters showing exactly how funds are allocated.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I get a tax receipt?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We provide official receipts for all donations over KES 1,000. These can be used for tax purposes where applicable.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What payment methods do you accept?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We accept M-Pesa (Kenya), PayPal, and credit/debit cards. All payments are processed securely.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I cancel my monthly support?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your monthly support at any time through your account settings. There are no cancellation fees.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How do I update my payment information?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can update your payment information by logging into your account or contacting our support team at support@gogotechnexus.com.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Are there any rewards for supporters?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Monthly supporters receive regular updates, early access to new features, and recognition on our website. Higher-tier supporters also get advisory input opportunities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer (same as main page) -->
+    <footer class="company-footer">
+        <!-- Copy footer from index.html -->
+    </footer>
+
+    <!-- Donation Modal -->
+    <div class="modal" id="donationModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('donationModal')">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <h2>Complete Your Donation</h2>
+                <div id="donationDetails">
+                    <!-- Dynamic content -->
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- M-Pesa Payment Popup -->
+<div class="modal" id="mpesaModal">
+    <div class="modal-content mpesa-modal">
+        <button class="modal-close" onclick="closeMpesaModal()">
+            <i class="fas fa-times"></i>
+        </button>
+        
+        <div class="mpesa-header">
+            <div class="mpesa-logo">
+                <div class="mpesa-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>M-Pesa Payment</h3>
+            </div>
+            <div class="mpesa-amount" id="mpesaAmountDisplay">KES 0.00</div>
+        </div>
+        
+        <div class="mpesa-body">
+            <!-- Transaction Steps -->
+            <div class="transaction-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <div class="step-text">Confirm Payment</div>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <div class="step-text">Enter PIN</div>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <div class="step-text">Processing</div>
+                </div>
+                <div class="step" data-step="4">
+                    <div class="step-number">4</div>
+                    <div class="step-text">Complete</div>
+                </div>
+            </div>
+            
+            <!-- Step 1: Confirm Payment -->
+            <div class="mpesa-step step-1 active">
+                <div class="transaction-details">
+                    <div class="detail-row">
+                        <span class="detail-label">Recipient:</span>
+                        <span class="detail-value">GOGOTECH NEXUS</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Account:</span>
+                        <span class="detail-value">Donation</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Amount:</span>
+                        <span class="detail-value" id="confirmAmount">KES 0.00</span>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Phone Number:</span>
+                        <div class="phone-input">
+                            <span class="country-code">+254</span>
+                            <input type="tel" id="mpesaPhone" placeholder="7XX XXX XXX" 
+                                   maxlength="9" pattern="[0-9]{9}">
+                            <button class="edit-btn" onclick="editPhoneNumber()">
+                                <i class="fas fa-edit"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="detail-row">
+                        <span class="detail-label">Reference:</span>
+                        <span class="detail-value" id="paymentReference">DON-0001</span>
+                    </div>
+                </div>
+                
+                <div class="mpesa-instruction">
+                    <i class="fas fa-info-circle"></i>
+                    <p>You'll receive a prompt on your phone to enter your M-Pesa PIN</p>
+                </div>
+                
+                <button class="btn-primary btn-mpesa" onclick="proceedToPinStep()">
+                    <i class="fas fa-arrow-right"></i>
+                    Proceed to Pay
+                </button>
+            </div>
+            
+            <!-- Step 2: Enter PIN -->
+            <div class="mpesa-step step-2">
+                <div class="pin-header">
+                    <div class="simulated-phone">
+                        <div class="phone-screen">
+                            <div class="phone-header">
+                                <span class="phone-time">14:30</span>
+                                <div class="phone-signal">
+                                    <i class="fas fa-signal"></i>
+                                    <i class="fas fa-wifi"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="mpesa-prompt">
+                                <div class="prompt-header">
+                                    <div class="safaricom-logo">
+                                        <span style="color: #FF0000">S</span>
+                                        <span style="color: #FF6600">A</span>
+                                        <span style="color: #FFFF00">F</span>
+                                        <span style="color: #008000">A</span>
+                                        <span style="color: #0000FF">R</span>
+                                        <span style="color: #4B0082">I</span>
+                                        <span style="color: #EE82EE">C</span>
+                                        <span style="color: #FF0000">O</span>
+                                        <span style="color: #FF6600">M</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="prompt-body">
+                                    <p class="prompt-title">Confirm Payment</p>
+                                    <p class="prompt-subtitle">GOGOTECH NEXUS</p>
+                                    
+                                    <div class="prompt-details">
+                                        <p>Amount: <span id="promptAmount">KES 0.00</span></p>
+                                        <p>To: <span>Business Payment</span></p>
+                                        <p>Ref: <span id="promptRef">DON-0001</span></p>
+                                    </div>
+                                    
+                                    <div class="pin-input-container">
+                                        <label for="mpesaPin">Enter M-Pesa PIN:</label>
+                                        <div class="pin-display">
+                                            <input type="password" id="mpesaPin" maxlength="6" 
+                                                   pattern="[0-9]{6}" inputmode="numeric">
+                                            <div class="pin-dots">
+                                                <span class="pin-dot"></span>
+                                                <span class="pin-dot"></span>
+                                                <span class="pin-dot"></span>
+                                                <span class="pin-dot"></span>
+                                                <span class="pin-dot"></span>
+                                                <span class="pin-dot"></span>
+                                            </div>
+                                        </div>
+                                        <p class="pin-note">Enter your 6-digit M-Pesa PIN</p>
+                                    </div>
+                                    
+                                    <div class="prompt-actions">
+                                        <button class="btn-cancel" onclick="cancelPayment()">
+                                            Cancel
+                                        </button>
+                                        <button class="btn-ok" onclick="processMpesaPayment()">
+                                            OK
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 3: Processing -->
+            <div class="mpesa-step step-3">
+                <div class="processing-container">
+                    <div class="processing-spinner">
+                        <div class="spinner-circle"></div>
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    
+                    <h3>Processing Payment</h3>
+                    <p>Please wait while we process your transaction...</p>
+                    
+                    <div class="progress-bar processing">
+                        <div class="progress-indicator"></div>
+                    </div>
+                    
+                    <div class="processing-steps">
+                        <div class="processing-step active">
+                            <i class="fas fa-check"></i>
+                            <span>Request Sent</span>
+                        </div>
+                        <div class="processing-step">
+                            <i class="fas fa-sync-alt"></i>
+                            <span>Awaiting Response</span>
+                        </div>
+                        <div class="processing-step">
+                            <i class="fas fa-check"></i>
+                            <span>Processing</span>
+                        </div>
+                        <div class="processing-step">
+                            <i class="fas fa-check"></i>
+                            <span>Completing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Step 4: Complete -->
+            <div class="mpesa-step step-4">
+                <div class="success-container">
+                    <div class="success-icon">
+                        <div class="checkmark-circle">
+                            <div class="checkmark"></div>
+                        </div>
+                    </div>
+                    
+                    <h3>Payment Successful!</h3>
+                    <p>Your donation has been processed successfully</p>
+                    
+                    <div class="receipt">
+                        <div class="receipt-header">
+                            <h4>M-Pesa Receipt</h4>
+                            <span class="receipt-time" id="receiptTime">14:30</span>
+                        </div>
+                        
+                        <div class="receipt-details">
+                            <div class="receipt-row">
+                                <span>Transaction ID:</span>
+                                <span id="transactionId">MPE4X5Y6Z7</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span>Amount:</span>
+                                <span id="receiptAmount">KES 0.00</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span>Phone Number:</span>
+                                <span id="receiptPhone">+254 XXX XXX XXX</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span>Date:</span>
+                                <span id="receiptDate">Today</span>
+                            </div>
+                            <div class="receipt-row">
+                                <span>Status:</span>
+                                <span class="status-success">Completed</span>
+                            </div>
+                        </div>
+                        
+                        <div class="receipt-footer">
+                            <p>Thank you for your support!</p>
+                            <p>You will receive an SMS confirmation shortly</p>
+                        </div>
+                    </div>
+                    
+                    <button class="btn-primary" onclick="closeMpesaModal()">
+                        <i class="fas fa-check"></i>
+                        Done
+                    </button>
+                    
+                    <button class="btn-secondary" onclick="downloadReceipt()">
+                        <i class="fas fa-download"></i>
+                        Download Receipt
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="mpesa-footer">
+            <div class="security-notice">
+                <i class="fas fa-shield-alt"></i>
+                <span>Your payment is secure and encrypted</span>
+            </div>
+            <div class="support-link">
+                <i class="fas fa-question-circle"></i>
+                <span>Need help? <a href="#" onclick="showMpesaHelp()">Contact Support</a></span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="donate.js"></script>
+    <script src="payments.js"></script>
+    <script>
+        // Donation page specific scripts
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeDonationPage();
+        });
+        
+        function initializeDonationPage() {
+            // Amount buttons
+            document.querySelectorAll('.amount-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const amount = this.getAttribute('data-amount');
+                    if (amount === 'custom') {
+                        document.getElementById('customAmount').style.display = 'block';
+                        document.getElementById('customAmount').focus();
+                    } else {
+                        document.getElementById('customAmount').style.display = 'none';
+                        selectAmount(amount);
+                    }
+                });
+            });
+            
+            // Tier selection
+            document.querySelectorAll('.tier-select').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const tier = this.getAttribute('data-tier');
+                    selectTier(tier);
+                });
+            });
+            
+            // Project sponsorship
+            document.querySelectorAll('.sponsor-project').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const project = this.getAttribute('data-project');
+                    sponsorProject(project);
+                });
+            });
+            
+            // FAQ toggle
+            document.querySelectorAll('.faq-question').forEach(question => {
+                question.addEventListener('click', function() {
+                    this.parentElement.classList.toggle('active');
+                });
+            });
+        }
+        
+        function selectAmount(amount) {
+            // Handle amount selection
+            console.log('Selected amount:', amount);
+        }
+        
+        function selectTier(tier) {
+            // Handle tier selection
+            console.log('Selected tier:', tier);
+        }
+        
+        function sponsorProject(project) {
+            // Handle project sponsorship
+            console.log('Sponsored project:', project);
+        }
+    </script>
+</body>
+</html>

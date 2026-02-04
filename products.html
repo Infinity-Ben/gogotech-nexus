@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products - GogoTech Nexus</title>
+    <meta name="description" content="Explore GogoTech Nexus's innovative products including Wi-Fi systems, security solutions, and fintech applications for the African market.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="products.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="threeCanvas"></canvas>
+    
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Innovative Products</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item">Vision</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="portfolio.html" class="nav-item">Portfolio</a>
+                <a href="products.html" class="nav-item active">Products</a>
+                <a href="invest.html" class="nav-item">Invest</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="donate.html" class="btn-support">
+                        <i class="fas fa-heart"></i>
+                        Support Innovation
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Innovative <span class="gradient-text">Products</span></h1>
+                <p class="subtitle">
+                    Building technology solutions that solve real African problems. 
+                    Our products are designed for scalability, security, and impact.
+                </p>
+                
+                <div class="product-stats">
+                    <div class="stat">
+                        <i class="fas fa-rocket"></i>
+                        <div>
+                            <h3>3</h3>
+                            <p>Live Products</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-code-branch"></i>
+                        <div>
+                            <h3>2</h3>
+                            <p>In Development</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-lightbulb"></i>
+                        <div>
+                            <h3>3</h3>
+                            <p>Future Concepts</p>
+                        </div>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <div>
+                            <h3>5,000+</h3>
+                            <p>Users Served</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Tabs -->
+    <section class="product-tabs">
+        <div class="container">
+            <div class="tabs-header">
+                <h2>Our Product Portfolio</h2>
+                <p class="tabs-subtitle">Solutions built for the African market</p>
+            </div>
+            
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="live">
+                    <i class="fas fa-rocket"></i>
+                    Live Products
+                </button>
+                <button class="tab-btn" data-tab="development">
+                    <i class="fas fa-code-branch"></i>
+                    In Development
+                </button>
+                <button class="tab-btn" data-tab="future">
+                    <i class="fas fa-lightbulb"></i>
+                    Future Concepts
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Products -->
+    <section id="live" class="products-section active">
+        <div class="container">
+            <div class="products-grid">
+                <!-- GogoTech Wi-Fi Pro -->
+                <div class="product-card featured">
+                    <div class="product-badge">Flagship Product</div>
+                    <div class="product-image">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3>GogoTech Wi-Fi Pro</h3>
+                            <div class="product-status live">Live</div>
+                        </div>
+                        <p class="product-description">
+                            Enterprise-grade Wi-Fi management solution for businesses, 
+                            hotels, and public spaces with voucher system and analytics.
+                        </p>
+                        
+                        <div class="product-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Voucher generation & management</li>
+                                <li><i class="fas fa-check"></i> M-Pesa integration</li>
+                                <li><i class="fas fa-check"></i> Real-time analytics dashboard</li>
+                                <li><i class="fas fa-check"></i> Multi-location management</li>
+                                <li><i class="fas fa-check"></i> Bandwidth control & monitoring</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-pricing">
+                            <h4>Pricing Plans</h4>
+                            <div class="pricing-options">
+                                <div class="pricing-option">
+                                    <h5>Starter</h5>
+                                    <div class="price">KES 5,000<span>/month</span></div>
+                                    <p>Up to 100 users</p>
+                                    <button class="btn-primary">Get Started</button>
+                                </div>
+                                <div class="pricing-option">
+                                    <h5>Business</h5>
+                                    <div class="price">KES 15,000<span>/month</span></div>
+                                    <p>Up to 500 users</p>
+                                    <button class="btn-primary">Get Started</button>
+                                </div>
+                                <div class="pricing-option">
+                                    <h5>Enterprise</h5>
+                                    <div class="price">Custom</div>
+                                    <p>Unlimited users</p>
+                                    <button class="btn-secondary">Contact Sales</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-actions">
+                            <a href="demo-wifi.html" class="btn-secondary">
+                                <i class="fas fa-play"></i>
+                                Live Demo
+                            </a>
+                            <a href="docs-wifi.html" class="btn-tertiary">
+                                <i class="fas fa-book"></i>
+                                Documentation
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- SecureFlow Lite -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3>SecureFlow Lite</h3>
+                            <div class="product-status live">Live</div>
+                        </div>
+                        <p class="product-description">
+                            Basic security monitoring solution for small businesses, 
+                            providing essential protection at an affordable price.
+                        </p>
+                        
+                        <div class="product-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Basic threat detection</li>
+                                <li><i class="fas fa-check"></i> Monthly security reports</li>
+                                <li><i class="fas fa-check"></i> Email notifications</li>
+                                <li><i class="fas fa-check"></i> Basic compliance checks</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-pricing">
+                            <h4>Pricing</h4>
+                            <div class="pricing-single">
+                                <div class="price">KES 2,500<span>/month</span></div>
+                                <p>Perfect for small businesses</p>
+                                <button class="btn-primary">Subscribe Now</button>
+                            </div>
+                        </div>
+                        
+                        <div class="product-metrics">
+                            <h4>Impact Metrics</h4>
+                            <div class="metrics-grid">
+                                <div class="metric">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <div>
+                                        <h5>100+</h5>
+                                        <p>Businesses Protected</p>
+                                    </div>
+                                </div>
+                                <div class="metric">
+                                    <i class="fas fa-bug"></i>
+                                    <div>
+                                        <h5>1,000+</h5>
+                                        <p>Threats Blocked</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- BizConnect Portal -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3>BizConnect Portal</h3>
+                            <div class="product-status live">Live</div>
+                        </div>
+                        <p class="product-description">
+                            Business networking and resource sharing platform for 
+                            African entrepreneurs and small businesses.
+                        </p>
+                        
+                        <div class="product-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Business directory</li>
+                                <li><i class="fas fa-check"></i> Resource sharing</li>
+                                <li><i class="fas fa-check"></i> Networking events</li>
+                                <li><i class="fas fa-check"></i> Marketplace</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-pricing">
+                            <h4>Pricing</h4>
+                            <div class="pricing-free">
+                                <div class="price">Free</div>
+                                <p>Basic features included</p>
+                                <button class="btn-primary">Join Now</button>
+                            </div>
+                        </div>
+                        
+                        <div class="product-community">
+                            <h4>Community Stats</h4>
+                            <div class="community-stats">
+                                <span><i class="fas fa-users"></i> 2,500+ Members</span>
+                                <span><i class="fas fa-handshake"></i> 500+ Connections</span>
+                                <span><i class="fas fa-briefcase"></i> 1,000+ Listings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products in Development -->
+    <section id="development" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Products <span class="gradient-text">In Development</span></h2>
+                <p class="section-subtitle">Innovative solutions coming soon to the market</p>
+            </div>
+            
+            <div class="products-grid">
+                <!-- SecureFlow Pro -->
+                <div class="product-card">
+                    <div class="product-badge">Coming Soon</div>
+                    <div class="product-image">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3>SecureFlow Pro</h3>
+                            <div class="product-status development">Development</div>
+                        </div>
+                        <p class="product-description">
+                            Advanced security platform with AI-powered threat detection, 
+                            real-time monitoring, and compliance automation.
+                        </p>
+                        
+                        <div class="product-roadmap">
+                            <h4>Development Roadmap</h4>
+                            <div class="roadmap-steps">
+                                <div class="step active">
+                                    <div class="step-dot"></div>
+                                    <div class="step-content">
+                                        <h5>Phase 1: Core Development</h5>
+                                        <p>Q2 2024 - Basic framework complete</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-content">
+                                        <h5>Phase 2: Beta Testing</h5>
+                                        <p>Q3 2024 - Limited release</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-dot"></div>
+                                    <div class="step-content">
+                                        <h5>Phase 3: Public Launch</h5>
+                                        <p>Q4 2024 - Full release</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-features">
+                            <h4>Planned Features</h4>
+                            <ul>
+                                <li><i class="fas fa-brain"></i> AI threat detection</li>
+                                <li><i class="fas fa-bell"></i> Real-time alerts</li>
+                                <li><i class="fas fa-robot"></i> Automated compliance</li>
+                                <li><i class="fas fa-chart-network"></i> Network visualization</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="product-cta">
+                            <p>Interested in early access?</p>
+                            <button class="btn-primary">
+                                <i class="fas fa-user-plus"></i>
+                                Join Waitlist
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- JiraniPay -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="product-content">
+                        <div class="product-header">
+                            <h3>JiraniPay</h3>
+                            <div class="product-status development">Development</div>
+                        </div>
+                        <p class="product-description">
+                            Localized mobile payment solution for community businesses 
+                            with USSD and app-based transactions.
+                        </p>
+                        
+                        <div class="product-impact">
+                            <h4>Expected Impact</h4>
+                            <div class="impact-metrics">
+                                <div class="impact-metric">
+                                    <i class="fas fa-users"></i>
+                                    <div>
+                                        <h5>10,000+</h5>
+                                        <p>Users in Year 1</p>
+                                    </div>
+                                </div>
+                                <div class="impact-metric">
+                                    <i class="fas fa-store"></i>
+                                    <div>
+                                        <h5>500+</h5>
+                                        <p>Merchants</p>
+                                    </div>
+                                </div>
+                                <div class="impact-metric">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <div>
+                                        <h5>KES 50M</h5>
+                                        <p>Transaction Volume</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="product-funding">
+                            <h4>Development Status</h4>
+                            <div class="funding-progress">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 40%"></div>
+                                </div>
+                                <div class="progress-text">
+                                    <span>KES 800,000 raised</span>
+                                    <span>KES 2,000,000 goal</span>
+                                </div>
+                            </div>
+                            <p class="funding-note">
+                                Seeking additional funding and development partners
+                            </p>
+                        </div>
+                        
+                        <div class="product-actions">
+                            <button class="btn-primary">
+                                <i class="fas fa-handshake"></i>
+                                Partner With Us
+                            </button>
+                            <button class="btn-secondary">
+                                <i class="fas fa-donate"></i>
+                                Support Development
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Concepts -->
+    <section id="future" class="products-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Future <span class="gradient-text">Concepts</span></h2>
+                <p class="section-subtitle">Innovative ideas in research and planning phase</p>
+            </div>
+            
+            <div class="concepts-grid">
+                <div class="concept-card">
+                    <div class="concept-image">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="concept-content">
+                        <h3>CyberEd Academy</h3>
+                        <p class="concept-description">
+                            Online cybersecurity training platform with hands-on labs, 
+                            certification programs, and job placement assistance.
+                        </p>
+                        
+                        <div class="concept-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Virtual hacking labs</li>
+                                <li>Industry certifications</li>
+                                <li>Career mentorship</li>
+                                <li>Corporate training</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="concept-research">
+                            <h4>Research Phase</h4>
+                            <div class="research-status">
+                                <span class="status planning">Market Research</span>
+                                <span>Q1 2025 Launch Target</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="concept-card">
+                    <div class="concept-image">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="concept-content">
+                        <h3>AgriTech Connect</h3>
+                        <p class="concept-description">
+                            Digital platform connecting farmers with markets, 
+                            providing weather data, and offering farming insights.
+                        </p>
+                        
+                        <div class="concept-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Marketplace for produce</li>
+                                <li>Weather forecasting</li>
+                                <li>Farming best practices</li>
+                                <li>Mobile access</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="concept-research">
+                            <h4>Research Phase</h4>
+                            <div class="research-status">
+                                <span class="status planning">Feasibility Study</span>
+                                <span>Q2 2025 Launch Target</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="concept-card">
+                    <div class="concept-image">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="concept-content">
+                        <h3>Smart Village Platform</h3>
+                        <p class="concept-description">
+                            Integrated platform for rural communities offering 
+                            digital services, education, and economic opportunities.
+                        </p>
+                        
+                        <div class="concept-features">
+                            <h4>Key Features</h4>
+                            <ul>
+                                <li>Digital literacy programs</li>
+                                <li>E-government services</li>
+                                <li>Local business support</li>
+                                <li>Community networking</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="concept-research">
+                            <h4>Research Phase</h4>
+                            <div class="research-status">
+                                <span class="status planning">Concept Development</span>
+                                <span>Q3 2025 Launch Target</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="concept-cta">
+                <h3>Have an Idea for Collaboration?</h3>
+                <p>We're always open to new ideas and partnerships for innovative projects.</p>
+                <a href="contact.html" class="btn-primary">
+                    <i class="fas fa-lightbulb"></i>
+                    Propose a Concept
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Comparison -->
+    <section class="product-comparison">
+        <div class="container">
+            <div class="section-header">
+                <h2>Product <span class="gradient-text">Comparison</span></h2>
+                <p class="section-subtitle">Compare our solutions to find the right fit for your needs</p>
+            </div>
+            
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Wi-Fi Pro</th>
+                            <th>SecureFlow Lite</th>
+                            <th>SecureFlow Pro</th>
+                            <th>JiraniPay</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Status</td>
+                            <td><span class="status-badge live">Live</span></td>
+                            <td><span class="status-badge live">Live</span></td>
+                            <td><span class="status-badge development">Development</span></td>
+                            <td><span class="status-badge development">Development</span></td>
+                        </tr>
+                        <tr>
+                            <td>Target Market</td>
+                            <td>Businesses, Hotels</td>
+                            <td>Small Businesses</td>
+                            <td>Enterprises</td>
+                            <td>Community Businesses</td>
+                        </tr>
+                        <tr>
+                            <td>Pricing Model</td>
+                            <td>Monthly Subscription</td>
+                            <td>Monthly Subscription</td>
+                            <td>Custom Enterprise</td>
+                            <td>Transaction-based</td>
+                        </tr>
+                        <tr>
+                            <td>M-Pesa Integration</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Analytics Dashboard</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td>Basic</td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>API Access</td>
+                            <td>Limited</td>
+                            <td><i class="fas fa-times"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                            <td><i class="fas fa-check"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Support</td>
+                            <td>Business Hours</td>
+                            <td>Email Support</td>
+                            <td>24/7 Priority</td>
+                            <td>Community Support</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Stories -->
+    <section class="customer-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer <span class="gradient-text">Success Stories</span></h2>
+                <p class="section-subtitle">How our products are making a difference</p>
+            </div>
+            
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-content">
+                        <div class="story-quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"GogoTech Wi-Fi Pro transformed our cafe's revenue. The voucher system is easy for customers and the analytics help us understand usage patterns."</p>
+                        </div>
+                        <div class="story-author">
+                            <div class="author-avatar">
+                                <img src="assets/images/img10.jpg" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>Sarah Otieno</h4>
+                                <p>Owner, Urban Cafe</p>
+                                <div class="author-product">
+                                    <i class="fas fa-wifi"></i>
+                                    <span>Wi-Fi Pro Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-content">
+                        <div class="story-quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"SecureFlow Lite gave us peace of mind about our business security. The monthly reports help us stay compliant and protected."</p>
+                        </div>
+                        <div class="story-author">
+                            <div class="author-avatar">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>James Mwangi</h4>
+                                <p>CEO, Small Business Solutions</p>
+                                <div class="author-product">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <span>SecureFlow Customer</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-content">
+                        <div class="story-quote">
+                            <i class="fas fa-quote-left"></i>
+                            <p>"BizConnect Portal helped us network with other entrepreneurs and find new business opportunities. The community is invaluable."</p>
+                        </div>
+                        <div class="story-author">
+                            <div class="author-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Customer">
+                            </div>
+                            <div class="author-info">
+                                <h4>David Kimani</h4>
+                                <p>Founder, Startup Kenya</p>
+                                <div class="author-product">
+                                    <i class="fas fa-briefcase"></i>
+                                    <span>BizConnect Member</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Roadmap -->
+    <section class="product-roadmap-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Product <span class="gradient-text">Roadmap</span></h2>
+                <p class="section-subtitle">Our vision for future development and innovation</p>
+            </div>
+            
+            <div class="roadmap-timeline">
+                <div class="timeline-phase">
+                    <div class="phase-header">
+                        <div class="phase-year">2024</div>
+                        <h3>Expansion & Enhancement</h3>
+                    </div>
+                    <div class="phase-projects">
+                        <div class="project">
+                            <div class="project-status completed">Completed</div>
+                            <h4>Wi-Fi Pro v2.0</h4>
+                            <p>Enhanced analytics and reporting features</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status ongoing">In Progress</div>
+                            <h4>SecureFlow Pro Beta</h4>
+                            <p>AI-powered security platform development</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status upcoming">Upcoming</div>
+                            <h4>JiraniPay Pilot</h4>
+                            <p>Limited pilot program launch</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-phase">
+                    <div class="phase-header">
+                        <div class="phase-year">2025</div>
+                        <h3>Market Growth</h3>
+                    </div>
+                    <div class="phase-projects">
+                        <div class="project">
+                            <div class="project-status upcoming">Planned</div>
+                            <h4>CyberEd Academy Launch</h4>
+                            <p>Cybersecurity training platform</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status upcoming">Planned</div>
+                            <h4>Regional Expansion</h4>
+                            <p>Expand to Uganda and Tanzania markets</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status upcoming">Planned</div>
+                            <h4>Enterprise Suite</h4>
+                            <p>Comprehensive business solutions package</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-phase">
+                    <div class="phase-header">
+                        <div class="phase-year">2026+</div>
+                        <h3>Innovation & Impact</h3>
+                    </div>
+                    <div class="phase-projects">
+                        <div class="project">
+                            <div class="project-status concept">Concept</div>
+                            <h4>AgriTech Platform</h4>
+                            <p>Digital solutions for agriculture sector</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status concept">Concept</div>
+                            <h4>Smart Cities Initiative</h4>
+                            <p>Urban technology solutions</p>
+                        </div>
+                        <div class="project">
+                            <div class="project-status concept">Concept</div>
+                            <h4>AI Research Lab</h4>
+                            <p>Advanced technology research center</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="products-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Get Started With Our Products</h2>
+                <p>Choose the solution that's right for you or contact us for a custom solution.</p>
+                
+                <div class="cta-options">
+                    <div class="option">
+                        <i class="fas fa-shopping-cart"></i>
+                        <h4>Purchase Product</h4>
+                        <p>Get started with one of our live products</p>
+                        <a href="#live" class="btn-primary">View Products</a>
+                    </div>
+                    
+                    <div class="option">
+                        <i class="fas fa-lightbulb"></i>
+                        <h4>Join Beta Program</h4>
+                        <p>Get early access to products in development</p>
+                        <a href="#development" class="btn-secondary">Join Waitlist</a>
+                    </div>
+                    
+                    <div class="option">
+                        <i class="fas fa-handshake"></i>
+                        <h4>Become a Partner</h4>
+                        <p>Partner with us for reselling or development</p>
+                        <a href="contact.html" class="btn-tertiary">Partner Inquiry</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Innovative Products</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Building technology solutions that solve real problems for the African market.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#live">Live Products</a></li>
+                        <li><a href="#development">In Development</a></li>
+                        <li><a href="#future">Future Concepts</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="docs.html">Documentation</a></li>
+                        <li><a href="blog.html">Product Blog</a></li>
+                        <li><a href="support.html">Support Center</a></li>
+                        <li><a href="updates.html">Product Updates</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Product Support</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> support@gogotechnexus.com</li>
+                        <li><i class="fas fa-phone"></i> +254 707 065 115</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-8PM</li>
+                        <li><i class="fas fa-comment"></i> Live Chat Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+                    <p>All products are developed and supported in Kenya.</p>
+                </div>
+                
+                <div class="footer-bottom-right">
+                    <div class="product-badges">
+                        <span class="product-badge">Made in Kenya</span>
+                        <span class="product-badge">Secure by Design</span>
+                        <span class="product-badge">Customer First</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('productModal')">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="productModalContent">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="products.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Initialize products
+            initializeProducts();
+            
+            // Mobile menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Projects - GogoTech Nexus</title>
+    <meta name="description" content="Complete list of all projects completed by GogoTech Nexus across cybersecurity, software development, and digital solutions.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="projects.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="threeCanvas"></canvas>
+    
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Project Portfolio</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item">Vision</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="portfolio.html" class="nav-item">Portfolio</a>
+                <a href="projects.html" class="nav-item active">Projects</a>
+                <a href="products.html" class="nav-item">Products</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Start Project
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="projects-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our <span class="gradient-text">Projects</span></h1>
+                <p class="subtitle">
+                    Detailed view of all our completed and ongoing projects. Each project represents 
+                    our commitment to excellence and client satisfaction.
+                </p>
+                
+                <div class="project-categories">
+                    <div class="category-stats">
+                        <div class="stat">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h3>8</h3>
+                                <p>Security Projects</p>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-code"></i>
+                            <div>
+                                <h3>12</h3>
+                                <p>Development Projects</p>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-wifi"></i>
+                            <div>
+                                <h3>6</h3>
+                                <p>Wi-Fi Projects</p>
+                            </div>
+                        </div>
+                        <div class="stat">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h3>4</h3>
+                                <p>Consulting Projects</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section class="projects-filter">
+        <div class="container">
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="categoryFilter">Category:</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="cybersecurity">Cybersecurity</option>
+                        <option value="development">Software Development</option>
+                        <option value="wifi">Wi-Fi Solutions</option>
+                        <option value="consulting">Tech Consulting</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="statusFilter">Status:</label>
+                    <select id="statusFilter">
+                        <option value="all">All Status</option>
+                        <option value="completed">Completed</option>
+                        <option value="ongoing">Ongoing</option>
+                        <option value="upcoming">Upcoming</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="yearFilter">Year:</label>
+                    <select id="yearFilter">
+                        <option value="all">All Years</option>
+                        <option value="2024">2024</option>
+                        <option value="2023">2023</option>
+                        <option value="2022">2022</option>
+                        <option value="2021">2021</option>
+                    </select>
+                </div>
+                
+                <button id="clearFilters" class="btn-secondary">
+                    <i class="fas fa-times"></i>
+                    Clear Filters
+                </button>
+            </div>
+            
+            <div class="sort-options">
+                <label for="sortBy">Sort by:</label>
+                <select id="sortBy">
+                    <option value="newest">Newest First</option>
+                    <option value="oldest">Oldest First</option>
+                    <option value="name">Project Name</option>
+                    <option value="category">Category</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-grid-section">
+        <div class="container">
+            <div class="projects-info">
+                <h3 id="projectsCount">Showing 30 Projects</h3>
+                <div class="view-toggle">
+                    <button class="view-btn active" data-view="grid">
+                        <i class="fas fa-th"></i>
+                    </button>
+                    <button class="view-btn" data-view="list">
+                        <i class="fas fa-list"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="projectsContainer" class="projects-container grid-view">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+            
+            <div class="pagination">
+                <button class="pagination-btn" disabled>
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <span class="pagination-ellipsis">...</span>
+                <button class="pagination-btn">8</button>
+                <button class="pagination-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Types -->
+    <section class="project-types">
+        <div class="container">
+            <div class="section-header">
+                <h2>Project <span class="gradient-text">Types</span></h2>
+                <p class="section-subtitle">Our expertise across different project categories</p>
+            </div>
+            
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="type-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div class="type-content">
+                        <h3>Cybersecurity Projects</h3>
+                        <p>Security implementations, audits, and protection systems</p>
+                        <div class="type-stats">
+                            <div class="stat">
+                                <h4>8</h4>
+                                <p>Projects</p>
+                            </div>
+                            <div class="stat">
+                                <h4>100%</h4>
+                                <p>Success Rate</p>
+                            </div>
+                            <div class="stat">
+                                <h4>KES 15M</h4>
+                                <p>Client Savings</p>
+                            </div>
+                        </div>
+                        <a href="#cybersecurity" class="btn-link">
+                            View Security Projects <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="type-card">
+                    <div class="type-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="type-content">
+                        <h3>Software Development</h3>
+                        <p>Custom applications, systems, and digital solutions</p>
+                        <div class="type-stats">
+                            <div class="stat">
+                                <h4>12</h4>
+                                <p>Projects</p>
+                            </div>
+                            <div class="stat">
+                                <h4>95%</h4>
+                                <p>On-time Delivery</p>
+                            </div>
+                            <div class="stat">
+                                <h4>40%</h4>
+                                <p>Avg. Efficiency Gain</p>
+                            </div>
+                        </div>
+                        <a href="#development" class="btn-link">
+                            View Dev Projects <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="type-card">
+                    <div class="type-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div class="type-content">
+                        <h3>Wi-Fi Solutions</h3>
+                        <p>Network installations and management systems</p>
+                        <div class="type-stats">
+                            <div class="stat">
+                                <h4>6</h4>
+                                <p>Projects</p>
+                            </div>
+                            <div class="stat">
+                                <h4>99.9%</h4>
+                                <p>Uptime</p>
+                            </div>
+                            <div class="stat">
+                                <h4>25%</h4>
+                                <p>Avg. Revenue Increase</p>
+                            </div>
+                        </div>
+                        <a href="#wifi" class="btn-link">
+                            View Wi-Fi Projects <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="type-card">
+                    <div class="type-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="type-content">
+                        <h3>Tech Consulting</h3>
+                        <p>Strategic guidance and digital transformation</p>
+                        <div class="type-stats">
+                            <div class="stat">
+                                <h4>4</h4>
+                                <p>Projects</p>
+                            </div>
+                            <div class="stat">
+                                <h4>100%</h4>
+                                <p>Client Satisfaction</p>
+                            </div>
+                            <div class="stat">
+                                <h4>KES 50M</h4>
+                                <p>Client ROI</p>
+                            </div>
+                        </div>
+                        <a href="#consulting" class="btn-link">
+                            View Consulting <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Case Study -->
+    <section class="featured-case">
+        <div class="container">
+            <div class="case-content">
+                <div class="case-text">
+                    <div class="case-badge">Featured Case Study</div>
+                    <h2>Banking Security Transformation</h2>
+                    <p class="case-description">
+                        How we helped a leading financial institution achieve 100% security compliance 
+                        while improving operational efficiency by 45%.
+                    </p>
+                    
+                    <div class="case-highlights">
+                        <div class="highlight">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Zero Security Breaches</h4>
+                                <p>No security incidents since implementation</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>45% Efficiency Gain</h4>
+                                <p>Improved operational efficiency</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight">
+                            <i class="fas fa-money-bill-wave"></i>
+                            <div>
+                                <h4>KES 8M Savings</h4>
+                                <p>Annual cost savings achieved</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <a href="case-banking.html" class="btn-primary">
+                        <i class="fas fa-file-alt"></i>
+                        Read Full Case Study
+                    </a>
+                </div>
+                
+                <div class="case-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Banking Security">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <h4>Security Implementation</h4>
+                                <p>Comprehensive security measures deployed</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Timeline -->
+    <section class="project-timeline">
+        <div class="container">
+            <div class="section-header">
+                <h2>Project <span class="gradient-text">Timeline</span></h2>
+                <p class="section-subtitle">Our project journey over the years</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2024</div>
+                    <div class="timeline-content">
+                        <h3>Current Year Projects</h3>
+                        <div class="timeline-projects">
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Hospital CRM System</h4>
+                                    <p>Healthcare - Development</p>
+                                    <span class="milestone-status ongoing">Ongoing</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Manufacturing Security Audit</h4>
+                                    <p>Industrial - Cybersecurity</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Retail Chain Wi-Fi</h4>
+                                    <p>Retail - Wi-Fi Solutions</p>
+                                    <span class="milestone-status ongoing">Ongoing</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2023</div>
+                    <div class="timeline-content">
+                        <h3>Year of Growth</h3>
+                        <div class="timeline-projects">
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Banking Security Platform</h4>
+                                    <p>Finance - Cybersecurity</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Hotel Wi-Fi Network</h4>
+                                    <p>Hospitality - Wi-Fi Solutions</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>E-commerce Security</h4>
+                                    <p>Retail - Cybersecurity</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3>Foundation Year</h3>
+                        <div class="timeline-projects">
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>University Management System</h4>
+                                    <p>Education - Development</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>School Wi-Fi Network</h4>
+                                    <p>Education - Wi-Fi Solutions</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-milestone">
+                                <div class="milestone-dot"></div>
+                                <div class="milestone-content">
+                                    <h4>Digital Transformation Strategy</h4>
+                                    <p>Manufacturing - Consulting</p>
+                                    <span class="milestone-status completed">Completed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Industries We Serve -->
+    <section class="industries">
+        <div class="container">
+            <div class="section-header">
+                <h2>Industries <span class="gradient-text">We Serve</span></h2>
+                <p class="section-subtitle">Our expertise across various sectors</p>
+            </div>
+            
+            <div class="industries-grid">
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Finance & Banking</h3>
+                    <p>Security and compliance solutions for financial institutions</p>
+                    <div class="industry-stats">
+                        <span>8 Projects</span>
+                        <span>100% Compliance</span>
+                    </div>
+                </div>
+                
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Education</h3>
+                    <p>Technology solutions for schools and universities</p>
+                    <div class="industry-stats">
+                        <span>6 Projects</span>
+                        <span>10,000+ Users</span>
+                    </div>
+                </div>
+                
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-hotel"></i>
+                    </div>
+                    <h3>Hospitality</h3>
+                    <p>Wi-Fi and management systems for hotels and restaurants</p>
+                    <div class="industry-stats">
+                        <span>5 Projects</span>
+                        <span>30% Revenue Increase</span>
+                    </div>
+                </div>
+                
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Healthcare</h3>
+                    <p>Secure systems for healthcare providers</p>
+                    <div class="industry-stats">
+                        <span>4 Projects</span>
+                        <span>HIPAA Compliant</span>
+                    </div>
+                </div>
+                
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <h3>Manufacturing</h3>
+                    <p>Digital transformation and automation solutions</p>
+                    <div class="industry-stats">
+                        <span>3 Projects</span>
+                        <span>40% Efficiency Gain</span>
+                    </div>
+                </div>
+                
+                <div class="industry-card">
+                    <div class="industry-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Retail</h3>
+                    <p>E-commerce and in-store technology solutions</p>
+                    <div class="industry-stats">
+                        <span>4 Projects</span>
+                        <span>25% Sales Increase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="projects-cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Start Your Project Today</h2>
+                    <p>Ready to work with us? Let's discuss your project requirements and create something amazing together.</p>
+                    
+                    <div class="cta-buttons">
+                        <a href="contact.html" class="btn-primary btn-lg">
+                            <i class="fas fa-paper-plane"></i>
+                            Get Started
+                        </a>
+                        <a href="portfolio.html" class="btn-secondary btn-lg">
+                            <i class="fas fa-briefcase"></i>
+                            View Portfolio
+                        </a>
+                    </div>
+                    
+                    <div class="cta-info">
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Quick Start</h4>
+                                <p>Projects typically start within 1 week</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-file-contract"></i>
+                            <div>
+                                <h4>Detailed Proposal</h4>
+                                <p>Receive a comprehensive project proposal</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <h4>Dedicated Support</h4>
+                                <p>24/7 support during project execution</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Project Portfolio</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Delivering exceptional technology projects that drive business success and innovation.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Project Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#cybersecurity">Cybersecurity Projects</a></li>
+                        <li><a href="#development">Development Projects</a></li>
+                        <li><a href="#wifi">Wi-Fi Projects</a></li>
+                        <li><a href="#consulting">Consulting Projects</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="blog.html">Project Blog</a></li>
+                        <li><a href="whitepapers.html">Whitepapers</a></li>
+                        <li><a href="tools.html">Project Tools</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Projects Team</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> projects@gogotechnexus.com</li>
+                        <li><i class="fas fa-phone"></i> +254 700 000 000</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8AM-6PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('projectModal')">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="projectModalContent">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="projects.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Initialize projects
+            initializeProjects();
+            
+            // Mobile menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - GogoTech Nexus</title>
+    <meta name="description" content="Professional tech services including cybersecurity, software development, Wi-Fi solutions, and tech consulting for businesses across Africa.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="services.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="threeCanvas"></canvas>
+    
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Professional Tech Services</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item">Vision</a>
+                <a href="services.html" class="nav-item active">Services</a>
+                <a href="portfolio.html" class="nav-item">Portfolio</a>
+                <a href="products.html" class="nav-item">Products</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-phone"></i>
+                        Get Quote
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Professional <span class="gradient-text">Tech Services</span> for Businesses</h1>
+                <p class="subtitle">
+                    We provide comprehensive technology solutions designed to help your business 
+                    thrive in the digital age. From security to development, we've got you covered.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-check-circle"></i>
+                        <span>95% Client Satisfaction</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>24/7 Support Available</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Secure Solutions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Categories -->
+    <section class="services-categories">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="#cybersecurity" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Cybersecurity</h3>
+                    <p>Protect your business from digital threats</p>
+                    <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </a>
+                
+                <a href="#development" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Software Development</h3>
+                    <p>Custom solutions for your business needs</p>
+                    <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </a>
+                
+                <a href="#wifi" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3>Wi-Fi Solutions</h3>
+                    <p>Reliable internet access solutions</p>
+                    <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </a>
+                
+                <a href="#consulting" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Tech Consulting</h3>
+                    <p>Strategic technology guidance</p>
+                    <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cybersecurity Services -->
+    <section id="cybersecurity" class="service-detail">
+        <div class="container">
+            <div class="service-header">
+                <div class="service-title">
+                    <div class="service-icon-large">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div>
+                        <h2>Cybersecurity Solutions</h2>
+                        <p class="service-tagline">Protecting your digital assets in an evolving threat landscape</p>
+                    </div>
+                </div>
+                <a href="contact.html?service=cybersecurity" class="btn-primary">
+                    <i class="fas fa-shield-alt"></i>
+                    Get Protected
+                </a>
+            </div>
+            
+            <div class="service-content">
+                <div class="service-description">
+                    <p>
+                        In today's digital world, cybersecurity is not optional—it's essential. 
+                        We provide comprehensive security solutions designed specifically for 
+                        African businesses, protecting you from threats while ensuring compliance 
+                        with local and international standards.
+                    </p>
+                </div>
+                
+                <div class="service-packages">
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3>Basic Security Audit</h3>
+                            <div class="package-price">KES 25,000</div>
+                        </div>
+                        <div class="package-body">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Basic vulnerability assessment</li>
+                                <li><i class="fas fa-check"></i> Security posture analysis</li>
+                                <li><i class="fas fa-check"></i> Detailed security report</li>
+                                <li><i class="fas fa-check"></i> Priority recommendations</li>
+                                <li><i class="fas fa-check"></i> 30-day support</li>
+                            </ul>
+                            <a href="contact.html?package=basic-audit" class="btn-secondary">Select Plan</a>
+                        </div>
+                    </div>
+                    
+                    <div class="package-card featured">
+                        <div class="package-badge">Most Popular</div>
+                        <div class="package-header">
+                            <h3>Comprehensive Security Package</h3>
+                            <div class="package-price">KES 75,000</div>
+                        </div>
+                        <div class="package-body">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Full penetration testing</li>
+                                <li><i class="fas fa-check"></i> Network security configuration</li>
+                                <li><i class="fas fa-check"></i> Security policy development</li>
+                                <li><i class="fas fa-check"></i> Employee security training</li>
+                                <li><i class="fas fa-check"></i> 3-month ongoing support</li>
+                                <li><i class="fas fa-check"></i> Quarterly security reviews</li>
+                            </ul>
+                            <a href="contact.html?package=comprehensive" class="btn-primary">Select Plan</a>
+                        </div>
+                    </div>
+                    
+                    <div class="package-card">
+                        <div class="package-header">
+                            <h3>Enterprise Security Suite</h3>
+                            <div class="package-price">Custom Quote</div>
+                        </div>
+                        <div class="package-body">
+                            <ul>
+                                <li><i class="fas fa-check"></i> Everything in Comprehensive</li>
+                                <li><i class="fas fa-check"></i> 24/7 security monitoring</li>
+                                <li><i class="fas fa-check"></i> Incident response planning</li>
+                                <li><i class="fas fa-check"></i> Compliance assistance</li>
+                                <li><i class="fas fa-check"></i> Dedicated security manager</li>
+                                <li><i class="fas fa-check"></i> Annual security audits</li>
+                            </ul>
+                            <a href="contact.html?package=enterprise" class="btn-secondary">Get Custom Quote</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="service-features">
+                    <h3>What We Protect</h3>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-network-wired"></i>
+                            </div>
+                            <h4>Network Security</h4>
+                            <p>Secure your internal and external networks from unauthorized access</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>Data Protection</h4>
+                            <p>Encrypt and protect sensitive business and customer data</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-laptop-code"></i>
+                            </div>
+                            <h4>Application Security</h4>
+                            <p>Secure your web and mobile applications from vulnerabilities</p>
+                        </div>
+                        
+                        <div class="feature">
+                            <div class="feature-icon">
+                                <i class="fas fa-user-shield"></i>
+                            </div>
+                            <h4>Employee Training</h4>
+                            <p>Educate your team on security best practices and threat awareness</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Services -->
+    <section id="development" class="service-detail">
+        <div class="container">
+            <div class="service-header">
+                <div class="service-title">
+                    <div class="service-icon-large">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div>
+                        <h2>Software Development</h2>
+                        <p class="service-tagline">Custom solutions built for your specific business needs</p>
+                    </div>
+                </div>
+                <a href="contact.html?service=development" class="btn-primary">
+                    <i class="fas fa-code"></i>
+                    Start Project
+                </a>
+            </div>
+            
+            <div class="service-content">
+                <div class="service-description">
+                    <p>
+                        From simple websites to complex enterprise systems, we build software 
+                        that solves your business challenges. Our agile development process 
+                        ensures you get exactly what you need, when you need it.
+                    </p>
+                </div>
+                
+                <div class="development-types">
+                    <h3>Our Development Services</h3>
+                    <div class="types-grid">
+                        <div class="type-card">
+                            <div class="type-icon">
+                                <i class="fas fa-globe"></i>
+                            </div>
+                            <h4>Web Applications</h4>
+                            <p>Responsive, scalable web solutions built with modern technologies</p>
+                            <div class="tech-stack">
+                                <span>React</span>
+                                <span>Vue.js</span>
+                                <span>Node.js</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                        
+                        <div class="type-card">
+                            <div class="type-icon">
+                                <i class="fas fa-mobile-alt"></i>
+                            </div>
+                            <h4>Mobile Apps</h4>
+                            <p>iOS and Android applications for reaching customers on the go</p>
+                            <div class="tech-stack">
+                                <span>React Native</span>
+                                <span>Flutter</span>
+                                <span>Swift</span>
+                                <span>Kotlin</span>
+                            </div>
+                        </div>
+                        
+                        <div class="type-card">
+                            <div class="type-icon">
+                                <i class="fas fa-desktop"></i>
+                            </div>
+                            <h4>Desktop Applications</h4>
+                            <p>Powerful desktop software for Windows, Mac, and Linux</p>
+                            <div class="tech-stack">
+                                <span>Java</span>
+                                <span>Electron</span>
+                                <span>.NET</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                        
+                        <div class="type-card">
+                            <div class="type-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h4>Business Systems</h4>
+                            <p>Custom ERP, CRM, and management systems for your operations</p>
+                            <div class="tech-stack">
+                                <span>Java</span>
+                                <span>Spring Boot</span>
+                                <span>MySQL</span>
+                                <span>PostgreSQL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="development-process">
+                    <h3>Our Development Process</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Discovery & Planning</h4>
+                                <p>We understand your requirements and plan the project scope</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Design & Prototyping</h4>
+                                <p>We create wireframes and prototypes for your approval</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Development</h4>
+                                <p>Our team builds your solution with regular updates</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Testing & Quality Assurance</h4>
+                                <p>Rigorous testing ensures everything works perfectly</p>
+                            </div>
+                        </div>
+                        
+                        <div class="step">
+                            <div class="step-number">5</div>
+                            <div class="step-content">
+                                <h4>Deployment & Support</h4>
+                                <p>We launch your solution and provide ongoing support</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wi-Fi Solutions -->
+    <section id="wifi" class="service-detail">
+        <div class="container">
+            <div class="service-header">
+                <div class="service-title">
+                    <div class="service-icon-large">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <div>
+                        <h2>Wi-Fi & Network Solutions</h2>
+                        <p class="service-tagline">Reliable internet access solutions for businesses of all sizes</p>
+                    </div>
+                </div>
+                <a href="contact.html?service=wifi" class="btn-primary">
+                    <i class="fas fa-wifi"></i>
+                    Get Connected
+                </a>
+            </div>
+            
+            <div class="service-content">
+                <div class="service-description">
+                    <p>
+                        Whether you need internet for your office, want to monetize your 
+                        connection, or require a secure network setup, our Wi-Fi solutions 
+                        provide reliable, secure, and manageable connectivity.
+                    </p>
+                </div>
+                
+                <div class="wifi-solutions">
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <div class="solution-content">
+                            <h3>Business Wi-Fi Setup</h3>
+                            <p>Professional Wi-Fi installation for offices, retail spaces, and restaurants</p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Site survey & planning</li>
+                                <li><i class="fas fa-check"></i> Equipment installation</li>
+                                <li><i class="fas fa-check"></i> Network configuration</li>
+                                <li><i class="fas fa-check"></i> Security setup</li>
+                                <li><i class="fas fa-check"></i> Ongoing maintenance</li>
+                            </ul>
+                            <div class="solution-price">
+                                <span>Starting from KES 50,000</span>
+                                <a href="contact.html?solution=business-wifi" class="btn-secondary">Get Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <i class="fas fa-ticket-alt"></i>
+                        </div>
+                        <div class="solution-content">
+                            <h3>Voucher Hotspot System</h3>
+                            <p>Monetize your internet connection with our voucher-based system</p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Complete hotspot setup</li>
+                                <li><i class="fas fa-check"></i> Voucher generation system</li>
+                                <li><i class="fas fa-check"></i> M-Pesa integration</li>
+                                <li><i class="fas fa-check"></i> Admin dashboard</li>
+                                <li><i class="fas fa-check"></i> Analytics & reporting</li>
+                            </ul>
+                            <div class="solution-price">
+                                <span>Starting from KES 150,000</span>
+                                <a href="contact.html?solution=hotspot" class="btn-secondary">Get Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="solution-card">
+                        <div class="solution-image">
+                            <i class="fas fa-hotel"></i>
+                        </div>
+                        <div class="solution-content">
+                            <h3>Hospitality Solutions</h3>
+                            <p>Guest Wi-Fi solutions for hotels, apartments, and event venues</p>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Captive portal setup</li>
+                                <li><i class="fas fa-check"></i> Bandwidth management</li>
+                                <li><i class="fas fa-check"></i> Guest management</li>
+                                <li><i class="fas fa-check"></i> Marketing integration</li>
+                                <li><i class="fas fa-check"></i> 24/7 monitoring</li>
+                            </ul>
+                            <div class="solution-price">
+                                <span>Starting from KES 100,000</span>
+                                <a href="contact.html?solution=hospitality" class="btn-secondary">Get Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consulting Services -->
+    <section id="consulting" class="service-detail">
+        <div class="container">
+            <div class="service-header">
+                <div class="service-title">
+                    <div class="service-icon-large">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div>
+                        <h2>Technology Consulting</h2>
+                        <p class="service-tagline">Strategic guidance for your technology journey</p>
+                    </div>
+                </div>
+                <a href="contact.html?service=consulting" class="btn-primary">
+                    <i class="fas fa-chart-line"></i>
+                    Get Consultation
+                </a>
+            </div>
+            
+            <div class="service-content">
+                <div class="service-description">
+                    <p>
+                        Not sure where to start with your technology needs? Our consulting 
+                        services provide the strategic guidance you need to make informed 
+                        decisions and maximize your technology investments.
+                    </p>
+                </div>
+                
+                <div class="consulting-areas">
+                    <h3>Consulting Areas</h3>
+                    <div class="areas-grid">
+                        <div class="area-card">
+                            <h4>Digital Transformation</h4>
+                            <p>Guide your business through digital transformation with proven strategies</p>
+                            <div class="area-topics">
+                                <span>Process automation</span>
+                                <span>Cloud migration</span>
+                                <span>Digital strategy</span>
+                            </div>
+                        </div>
+                        
+                        <div class="area-card">
+                            <h4>Technology Stack Selection</h4>
+                            <p>Choose the right technologies for your specific needs and budget</p>
+                            <div class="area-topics">
+                                <span>Platform evaluation</span>
+                                <span>Cost analysis</span>
+                                <span>Vendor selection</span>
+                            </div>
+                        </div>
+                        
+                        <div class="area-card">
+                            <h4>IT Infrastructure Planning</h4>
+                            <p>Design and plan scalable IT infrastructure for growth</p>
+                            <div class="area-topics">
+                                <span>Network design</span>
+                                <span>Hardware planning</span>
+                                <span>Cloud architecture</span>
+                            </div>
+                        </div>
+                        
+                        <div class="area-card">
+                            <h4>Budget & ROI Analysis</h4>
+                            <p>Plan your technology budget and measure return on investment</p>
+                            <div class="area-topics">
+                                <span>Cost forecasting</span>
+                                <span>ROI calculation</span>
+                                <span>Budget optimization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="consulting-packages">
+                    <h3>Consulting Packages</h3>
+                    <div class="packages-grid">
+                        <div class="consulting-package">
+                            <div class="package-header">
+                                <h4>Strategy Session</h4>
+                                <div class="package-duration">2 Hours</div>
+                            </div>
+                            <div class="package-price">KES 15,000</div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> In-depth business analysis</li>
+                                <li><i class="fas fa-check"></i> Technology assessment</li>
+                                <li><i class="fas fa-check"></i> Strategic recommendations</li>
+                                <li><i class="fas fa-check"></i> Actionable roadmap</li>
+                            </ul>
+                            <a href="contact.html?package=strategy" class="btn-secondary">Book Session</a>
+                        </div>
+                        
+                        <div class="consulting-package featured">
+                            <div class="package-badge">Recommended</div>
+                            <div class="package-header">
+                                <h4>Digital Transformation Plan</h4>
+                                <div class="package-duration">2 Weeks</div>
+                            </div>
+                            <div class="package-price">KES 50,000</div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Comprehensive assessment</li>
+                                <li><i class="fas fa-check"></i> 3-year technology roadmap</li>
+                                <li><i class="fas fa-check"></i> Implementation plan</li>
+                                <li><i class="fas fa-check"></i> Budget analysis</li>
+                                <li><i class="fas fa-check"></i> Vendor recommendations</li>
+                            </ul>
+                            <a href="contact.html?package=transformation" class="btn-primary">Get Started</a>
+                        </div>
+                        
+                        <div class="consulting-package">
+                            <div class="package-header">
+                                <h4>Ongoing Advisory</h4>
+                                <div class="package-duration">Monthly</div>
+                            </div>
+                            <div class="package-price">KES 25,000<span>/month</span></div>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Monthly strategy sessions</li>
+                                <li><i class="fas fa-check"></i> Technology guidance</li>
+                                <li><i class="fas fa-check"></i> Vendor management support</li>
+                                <li><i class="fas fa-check"></i> Performance reviews</li>
+                            </ul>
+                            <a href="contact.html?package=advisory" class="btn-secondary">Subscribe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why Choose GogoTech Nexus</h2>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Security-First Approach</h3>
+                    <p>Security is built into every solution we deliver, not added as an afterthought.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Proven Track Record</h3>
+                    <p>95% client satisfaction rate with successful projects across multiple industries.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Timely Delivery</h3>
+                    <p>We deliver projects on time, every time, with transparent communication.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Ongoing Support</h3>
+                    <p>We provide comprehensive support to ensure your success long-term.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Transparent Pricing</h3>
+                    <p>No hidden fees or surprises. We provide clear, upfront pricing.</p>
+                </div>
+                
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3>Quality Guarantee</h3>
+                    <p>We stand behind our work with a 100% satisfaction guarantee.</p>
+                </div>
+            </div>
+            
+            <div class="client-testimonials">
+                <h3>What Our Clients Say</h3>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"GogoTech Nexus transformed our cybersecurity posture. Their team was professional, knowledgeable, and delivered exactly what we needed."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>James Mwangi</h4>
+                                <p>CTO, Safi Finance</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The Wi-Fi hotspot system has increased our revenue by 30%. The M-Pesa integration makes it so easy for our customers to pay."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Otieno</h4>
+                                <p>Owner, Urban Cafe</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"Their development team built our student management system from scratch. It's efficient, user-friendly, and exactly what we needed."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Dr. Peter Kamau</h4>
+                                <p>Principal, Pioneer Academy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Business?</h2>
+                    <p>Let's discuss how our services can help you achieve your goals.</p>
+                    
+                    <div class="cta-actions">
+                        <a href="contact.html" class="btn-primary btn-lg">
+                            <i class="fas fa-calendar-check"></i>
+                            Schedule Consultation
+                        </a>
+                        <a href="https://wa.me/254707065115?text=Hello,%20I%E2%80%99m%20interested%20in%20your%20tech%20services.%20Can%20we%20talk%3F
+                        " class="btn-secondary btn-lg">
+                            <i class="fab fa-whatsapp"></i>
+                            Call Us Now
+                        </a>
+                    </div>
+                    
+                    <div class="cta-info">
+                        <div class="info-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Response Time</h4>
+                                <p>We respond within 2 hours during business hours</p>
+                            </div>
+                        </div>
+                        
+                        <div class="info-item">
+                            <i class="fas fa-file-contract"></i>
+                            <div>
+                                <h4>Free Proposal</h4>
+                                <p>Get a detailed proposal with no obligation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Professional Tech Services</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Providing comprehensive technology solutions for businesses across Africa.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#cybersecurity">Cybersecurity</a></li>
+                        <li><a href="#development">Software Development</a></li>
+                        <li><a href="#wifi">Wi-Fi Solutions</a></li>
+                        <li><a href="#consulting">Tech Consulting</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-phone"></i> +254 707 065 115</li>
+                        <li><i class="fas fa-envelope"></i> services@gogotechnexus.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Get updates on new services and tech insights.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Mobile menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+            
+            // Smooth scroll for category links
+            document.querySelectorAll('.category-card').forEach(card => {
+                card.addEventListener('click', function(e) {
+                    if (this.getAttribute('href').startsWith('#')) {
+                        e.preventDefault();
+                        const targetId = this.getAttribute('href');
+                        const targetElement = document.querySelector(targetId);
+                        
+                        if (targetElement) {
+                            window.scrollTo({
+                                top: targetElement.offsetTop - 100,
+                                behavior: 'smooth'
+                            });
+                        }
+                    }
+                });
+            });
+            
+            // Package selection animation
+            document.querySelectorAll('.package-card, .consulting-package').forEach(package => {
+                package.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px)';
+                });
+                
+                package.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+        });
+    </script>
+</body>
+</html>

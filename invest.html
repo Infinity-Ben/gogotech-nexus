@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investment Opportunities - GogoTech Nexus</title>
+    <meta name="description" content="Invest in Africa's tech future. Explore investment opportunities in GogoTech Nexus's innovative solutions.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="invest.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/chart.js/4.3.0/chart.umd.min.js"></script>
+</head>
+<body>
+    <!-- 3D Background -->
+    <canvas id="threeCanvas"></canvas>
+    
+    <!-- Navigation -->
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Innovating for Africa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item">Vision</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="portfolio.html" class="nav-item">Portfolio</a>
+                <a href="products.html" class="nav-item">Products</a>
+                <a href="invest.html" class="nav-item active">Invest</a>
+                <a href="team.html" class="nav-item">Team</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="donate.html" class="btn-support">
+                        <i class="fas fa-heart"></i>
+                        Support Us
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Investment Hero -->
+    <section class="invest-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Invest in <span class="gradient-text">Africa's Tech Future</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Join our mission to transform Africa through technology. Strategic investments with 
+                    meaningful impact and attractive returns.
+                </p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3 id="targetAmount">KES 50M</h3>
+                        <p>Investment Target</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 id="raisedAmount">KES 15.2M</h3>
+                        <p>Already Raised</p>
+                        <div class="progress-bar">
+                            <div class="progress" id="fundingProgress"></div>
+                        </div>
+                        <span class="progress-text">30% funded</span>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5x</h3>
+                        <p>Projected ROI</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>36</h3>
+                        <p>Days Left</p>
+                    </div>
+                </div>
+                
+                <div class="hero-actions">
+                    <a href="#investNow" class="btn-invest-now">
+                        <i class="fas fa-chart-line"></i>
+                        Invest Now
+                    </a>
+                    <a href="#pitchDeck" class="btn-secondary">
+                        <i class="fas fa-file-pdf"></i>
+                        View Pitch Deck
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 3D Financial Visualization -->
+        <div class="financial-visualization">
+            <div class="coin-3d" id="coin1">
+                <div class="coin-front"></div>
+                <div class="coin-back"></div>
+            </div>
+            <div class="coin-3d" id="coin2">
+                <div class="coin-front"></div>
+                <div class="coin-back"></div>
+            </div>
+            <div class="coin-3d" id="coin3">
+                <div class="coin-front"></div>
+                <div class="coin-back"></div>
+            </div>
+            <div class="graph-line" id="graphLine1"></div>
+            <div class="graph-line" id="graphLine2"></div>
+            <div class="graph-line" id="graphLine3"></div>
+        </div>
+    </section>
+
+    <!-- Investment Opportunities -->
+    <section class="opportunities-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment <span class="gradient-text">Opportunities</span></h2>
+                <p class="section-subtitle">Choose from different investment tiers with varying benefits</p>
+            </div>
+            
+            <div class="opportunities-grid">
+                <!-- Angel Investor -->
+                <div class="opportunity-card" data-tier="angel">
+                    <div class="card-3d-container">
+                        <div class="card-front">
+                            <div class="opportunity-header">
+                                <div class="tier-badge angel">
+                                    <i class="fas fa-angel"></i>
+                                </div>
+                                <h3>Angel Investor</h3>
+                                <div class="investment-range">
+                                    <h4>KES 100K - 1M</h4>
+                                    <p>Minimum Investment</p>
+                                </div>
+                            </div>
+                            <div class="opportunity-features">
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> 2x - 4x ROI Potential</li>
+                                    <li><i class="fas fa-check-circle"></i> Quarterly Reports</li>
+                                    <li><i class="fas fa-check-circle"></i> Investor Updates</li>
+                                    <li><i class="fas fa-check-circle"></i> Early Product Access</li>
+                                    <li><i class="fas fa-check-circle"></i> Company Swag</li>
+                                </ul>
+                            </div>
+                            <div class="opportunity-stats">
+                                <div class="stat">
+                                    <h4>15%</h4>
+                                    <p>Equity Offered</p>
+                                </div>
+                                <div class="stat">
+                                    <h4>3-5 Years</h4>
+                                    <p>Exit Timeline</p>
+                                </div>
+                            </div>
+                            <button class="btn-explore">
+                                <i class="fas fa-arrow-right"></i>
+                                Explore Details
+                            </button>
+                        </div>
+                        <div class="card-back">
+                            <div class="opportunity-details">
+                                <h3>Angel Investor Details</h3>
+                                <div class="detail-item">
+                                    <h4>Investment Terms</h4>
+                                    <p>Convertible note with 20% discount on Series A. 15% equity stake in the company.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Benefits</h4>
+                                    <ul>
+                                        <li>Priority access to new products</li>
+                                        <li>Quarterly financial reports</li>
+                                        <li>Annual investor meeting</li>
+                                        <li>Early exit opportunities</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Risk Level</h4>
+                                    <div class="risk-meter">
+                                        <div class="risk-level low"></div>
+                                        <span>Medium-High</span>
+                                    </div>
+                                </div>
+                                <button class="btn-invest" data-tier="angel">
+                                    <i class="fas fa-hand-holding-usd"></i>
+                                    Invest Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Venture Capital -->
+                <div class="opportunity-card featured" data-tier="venture">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="card-3d-container">
+                        <div class="card-front">
+                            <div class="opportunity-header">
+                                <div class="tier-badge venture">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h3>Venture Capital</h3>
+                                <div class="investment-range">
+                                    <h4>KES 1M - 10M</h4>
+                                    <p>Minimum Investment</p>
+                                </div>
+                            </div>
+                            <div class="opportunity-features">
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> 3x - 6x ROI Potential</li>
+                                    <li><i class="fas fa-check-circle"></i> Monthly Reports</li>
+                                    <li><i class="fas fa-check-circle"></i> Board Observer Seat</li>
+                                    <li><i class="fas fa-check-circle"></i> Co-Investment Rights</li>
+                                    <li><i class="fas fa-check-circle"></i> Strategic Input</li>
+                                </ul>
+                            </div>
+                            <div class="opportunity-stats">
+                                <div class="stat">
+                                    <h4>25%</h4>
+                                    <p>Equity Offered</p>
+                                </div>
+                                <div class="stat">
+                                    <h4>4-7 Years</h4>
+                                    <p>Exit Timeline</p>
+                                </div>
+                            </div>
+                            <button class="btn-explore">
+                                <i class="fas fa-arrow-right"></i>
+                                Explore Details
+                            </button>
+                        </div>
+                        <div class="card-back">
+                            <div class="opportunity-details">
+                                <h3>Venture Capital Details</h3>
+                                <div class="detail-item">
+                                    <h4>Investment Terms</h4>
+                                    <p>Preferred equity with 1x liquidation preference. 25% equity stake with anti-dilution protection.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Benefits</h4>
+                                    <ul>
+                                        <li>Board observer rights</li>
+                                        <li>Monthly performance reviews</li>
+                                        <li>Co-investment opportunities</li>
+                                        <li>Strategic guidance access</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Risk Level</h4>
+                                    <div class="risk-meter">
+                                        <div class="risk-level medium"></div>
+                                        <span>Medium</span>
+                                    </div>
+                                </div>
+                                <button class="btn-invest" data-tier="venture">
+                                    <i class="fas fa-hand-holding-usd"></i>
+                                    Invest Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Strategic Partner -->
+                <div class="opportunity-card" data-tier="strategic">
+                    <div class="card-3d-container">
+                        <div class="card-front">
+                            <div class="opportunity-header">
+                                <div class="tier-badge strategic">
+                                    <i class="fas fa-handshake"></i>
+                                </div>
+                                <h3>Strategic Partner</h3>
+                                <div class="investment-range">
+                                    <h4>KES 10M+</h4>
+                                    <p>Minimum Investment</p>
+                                </div>
+                            </div>
+                            <div class="opportunity-features">
+                                <ul>
+                                    <li><i class="fas fa-check-circle"></i> 4x - 8x ROI Potential</li>
+                                    <li><i class="fas fa-check-circle"></i> Weekly Reports</li>
+                                    <li><i class="fas fa-check-circle"></i> Board Seat</li>
+                                    <li><i class="fas fa-check-circle"></i> Joint Ventures</li>
+                                    <li><i class="fas fa-check-circle"></i> Exclusive Rights</li>
+                                </ul>
+                            </div>
+                            <div class="opportunity-stats">
+                                <div class="stat">
+                                    <h4>40%</h4>
+                                    <p>Equity Offered</p>
+                                </div>
+                                <div class="stat">
+                                    <h4>5-10 Years</h4>
+                                    <p>Exit Timeline</p>
+                                </div>
+                            </div>
+                            <button class="btn-explore">
+                                <i class="fas fa-arrow-right"></i>
+                                Explore Details
+                            </button>
+                        </div>
+                        <div class="card-back">
+                            <div class="opportunity-details">
+                                <h3>Strategic Partner Details</h3>
+                                <div class="detail-item">
+                                    <h4>Investment Terms</h4>
+                                    <p>Strategic partnership with equity stake up to 40%. Customized terms based on partnership goals.</p>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Benefits</h4>
+                                    <ul>
+                                        <li>Board of directors seat</li>
+                                        <li>Weekly strategic meetings</li>
+                                        <li>Joint venture opportunities</li>
+                                        <li>Market exclusivity rights</li>
+                                    </ul>
+                                </div>
+                                <div class="detail-item">
+                                    <h4>Risk Level</h4>
+                                    <div class="risk-meter">
+                                        <div class="risk-level low"></div>
+                                        <span>Low-Medium</span>
+                                    </div>
+                                </div>
+                                <button class="btn-invest" data-tier="strategic">
+                                    <i class="fas fa-hand-holding-usd"></i>
+                                    Invest Now
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Calculator -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment <span class="gradient-text">Calculator</span></h2>
+                <p class="section-subtitle">Calculate your potential returns based on different investment scenarios</p>
+            </div>
+            
+            <div class="calculator-grid">
+                <div class="calculator-controls">
+                    <div class="control-group">
+                        <label for="investmentAmount">
+                            <i class="fas fa-money-bill-wave"></i>
+                            Investment Amount (KES)
+                        </label>
+                        <div class="range-input">
+                            <input type="range" id="investmentAmount" min="100000" max="10000000" step="100000" value="1000000">
+                            <div class="range-values">
+                                <span>100K</span>
+                                <span id="currentAmount">1,000,000</span>
+                                <span>10M</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="investmentTier">
+                            <i class="fas fa-layer-group"></i>
+                            Investment Tier
+                        </label>
+                        <select id="investmentTier">
+                            <option value="angel">Angel Investor (2x - 4x)</option>
+                            <option value="venture" selected>Venture Capital (3x - 6x)</option>
+                            <option value="strategic">Strategic Partner (4x - 8x)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="investmentPeriod">
+                            <i class="fas fa-calendar-alt"></i>
+                            Investment Period (Years)
+                        </label>
+                        <div class="range-input">
+                            <input type="range" id="investmentPeriod" min="3" max="10" step="1" value="5">
+                            <div class="range-values">
+                                <span>3</span>
+                                <span id="currentPeriod">5</span>
+                                <span>10</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="control-group">
+                        <label for="growthScenario">
+                            <i class="fas fa-chart-line"></i>
+                            Growth Scenario
+                        </label>
+                        <select id="growthScenario">
+                            <option value="conservative">Conservative</option>
+                            <option value="moderate" selected>Moderate</option>
+                            <option value="aggressive">Aggressive</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="calculator-results">
+                    <div class="results-card">
+                        <div class="results-header">
+                            <h3>Projected Returns</h3>
+                            <div class="scenario-badge" id="scenarioBadge">Moderate</div>
+                        </div>
+                        
+                        <div class="results-visualization">
+                            <canvas id="returnsChart"></canvas>
+                        </div>
+                        
+                        <div class="results-summary">
+                            <div class="result-item">
+                                <h4>Initial Investment</h4>
+                                <p class="amount" id="initialInvestment">KES 1,000,000</p>
+                            </div>
+                            <div class="result-item">
+                                <h4>Projected Return</h4>
+                                <p class="amount projected" id="projectedReturn">KES 4,500,000</p>
+                            </div>
+                            <div class="result-item">
+                                <h4>Net Profit</h4>
+                                <p class="amount profit" id="netProfit">KES 3,500,000</p>
+                            </div>
+                            <div class="result-item">
+                                <h4>Annualized ROI</h4>
+                                <p class="amount roi" id="annualROI">35.0%</p>
+                            </div>
+                        </div>
+                        
+                        <button class="btn-simulate">
+                            <i class="fas fa-redo"></i>
+                            Run Simulation
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Financial Projections -->
+    <section class="projections-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Financial <span class="gradient-text">Projections</span></h2>
+                <p class="section-subtitle">5-year financial outlook and growth projections</p>
+            </div>
+            
+            <div class="projections-grid">
+                <div class="projection-card">
+                    <div class="projection-header">
+                        <i class="fas fa-chart-bar"></i>
+                        <h3>Revenue Growth</h3>
+                    </div>
+                    <div class="projection-chart">
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                    <div class="projection-stats">
+                        <div class="stat">
+                            <h4>Year 1</h4>
+                            <p>KES 10M</p>
+                        </div>
+                        <div class="stat">
+                            <h4>Year 3</h4>
+                            <p>KES 50M</p>
+                        </div>
+                        <div class="stat">
+                            <h4>Year 5</h4>
+                            <p>KES 150M</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="projection-card">
+                    <div class="projection-header">
+                        <i class="fas fa-user-friends"></i>
+                        <h3>Customer Growth</h3>
+                    </div>
+                    <div class="projection-chart">
+                        <canvas id="customerChart"></canvas>
+                    </div>
+                    <div class="projection-stats">
+                        <div class="stat">
+                            <h4>Year 1</h4>
+                            <p>100 Businesses</p>
+                        </div>
+                        <div class="stat">
+                            <h4>Year 3</h4>
+                            <p>500 Businesses</p>
+                        </div>
+                        <div class="stat">
+                            <h4>Year 5</h4>
+                            <p>1,500 Businesses</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="projection-card">
+                    <div class="projection-header">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <h3>Market Expansion</h3>
+                    </div>
+                    <div class="projection-map">
+                        <div class="map-visual">
+                            <div class="market-point" style="top: 45%; left: 50%;" data-market="Kenya">
+                                <div class="point-glow"></div>
+                                <div class="point-label">Year 1: Kenya</div>
+                            </div>
+                            <div class="market-point" style="top: 40%; left: 55%;" data-market="Uganda">
+                                <div class="point-glow"></div>
+                                <div class="point-label">Year 2: Uganda</div>
+                            </div>
+                            <div class="market-point" style="top: 50%; left: 55%;" data-market="Tanzania">
+                                <div class="point-glow"></div>
+                                <div class="point-label">Year 3: Tanzania</div>
+                            </div>
+                            <div class="market-point" style="top: 35%; left: 45%;" data-market="Rwanda">
+                                <div class="point-glow"></div>
+                                <div class="point-label">Year 4: Rwanda</div>
+                            </div>
+                            <div class="market-point" style="top: 30%; left: 40%;" data-market="Ethiopia">
+                                <div class="point-glow"></div>
+                                <div class="point-label">Year 5: Ethiopia</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="projection-stats">
+                        <div class="stat">
+                            <h4>Markets</h4>
+                            <p>5 Countries</p>
+                        </div>
+                        <div class="stat">
+                            <h4>Coverage</h4>
+                            <p>East Africa</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Process -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment <span class="gradient-text">Process</span></h2>
+                <p class="section-subtitle">Simple and transparent investment journey</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Initial Inquiry</h3>
+                        <p>Express your interest and receive detailed investment documentation.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            1-2 Days
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Due Diligence</h3>
+                        <p>Review financials, business model, and growth projections with our team.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            3-5 Days
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Term Sheet</h3>
+                        <p>Receive and review investment terms, valuation, and conditions.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            2-3 Days
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Legal Documentation</h3>
+                        <p>Finalize investment agreements with legal counsel from both parties.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            5-7 Days
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Funds Transfer</h3>
+                        <p>Transfer investment funds and receive confirmation of equity allocation.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            1-2 Days
+                        </div>
+                    </div>
+                    <div class="step-connector"></div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>Welcome & Onboarding</h3>
+                        <p>Join our investor community and access your investor dashboard.</p>
+                        <div class="step-duration">
+                            <i class="fas fa-clock"></i>
+                            Immediate
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Form -->
+    <section class="invest-form-section" id="investNow">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-header">
+                    <h2>Start Your <span class="gradient-text">Investment</span></h2>
+                    <p>Fill out the form below and our investment team will contact you within 24 hours.</p>
+                </div>
+                
+                <form id="investmentForm" class="investment-form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="investorName">
+                                <i class="fas fa-user"></i>
+                                Full Name
+                            </label>
+                            <input type="text" id="investorName" placeholder="John Doe" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="investorEmail">
+                                <i class="fas fa-envelope"></i>
+                                Email Address
+                            </label>
+                            <input type="email" id="investorEmail" placeholder="john@example.com" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="investorPhone">
+                                <i class="fas fa-phone"></i>
+                                Phone Number
+                            </label>
+                            <input type="tel" id="investorPhone" placeholder="+254 700 000 000" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="investorType">
+                                <i class="fas fa-briefcase"></i>
+                                Investor Type
+                            </label>
+                            <select id="investorType" required>
+                                <option value="">Select investor type</option>
+                                <option value="individual">Individual Investor</option>
+                                <option value="angel">Angel Investor</option>
+                                <option value="vc">Venture Capital</option>
+                                <option value="corporate">Corporate Investor</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="investmentTierSelect">
+                                <i class="fas fa-layer-group"></i>
+                                Investment Tier
+                            </label>
+                            <select id="investmentTierSelect" required>
+                                <option value="">Select investment tier</option>
+                                <option value="angel">Angel Investor (KES 100K - 1M)</option>
+                                <option value="venture">Venture Capital (KES 1M - 10M)</option>
+                                <option value="strategic">Strategic Partner (KES 10M+)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="investmentAmountInput">
+                                <i class="fas fa-money-bill-wave"></i>
+                                Investment Amount (KES)
+                            </label>
+                            <input type="number" id="investmentAmountInput" placeholder="1000000" min="100000" required>
+                            <div class="amount-slider">
+                                <input type="range" id="amountSlider" min="100000" max="50000000" step="100000" value="1000000">
+                                <div class="slider-values">
+                                    <span>100K</span>
+                                    <span id="selectedAmount">1,000,000</span>
+                                    <span>50M</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="investmentMessage">
+                                <i class="fas fa-comment"></i>
+                                Additional Information
+                            </label>
+                            <textarea id="investmentMessage" placeholder="Tell us about your investment goals, timeline, or any questions you may have..." rows="4"></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <div class="form-disclaimer">
+                            <input type="checkbox" id="investmentAgreement" required>
+                            <label for="investmentAgreement">
+                                I agree to the <a href="terms.html">Investment Terms</a> and <a href="privacy.html">Privacy Policy</a>. I understand that investing involves risks, including possible loss of principal.
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit-investment">
+                            <i class="fas fa-paper-plane"></i>
+                            Submit Investment Inquiry
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Investment <span class="gradient-text">FAQ</span></h2>
+                <p class="section-subtitle">Common questions about investing in GogoTech Nexus</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the minimum investment amount?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The minimum investment amount is KES 100,000 for Angel Investor tier. For Venture Capital tier, the minimum is KES 1,000,000, and for Strategic Partner tier, it's KES 10,000,000.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the expected return on investment?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Based on our financial projections and market analysis, we project returns of 2x-8x depending on the investment tier and holding period. Angel investors can expect 2x-4x, Venture Capital 3x-6x, and Strategic Partners 4x-8x over 3-10 years.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How are funds secured and managed?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All investment funds are held in a dedicated escrow account with a reputable Kenyan bank. Funds are only released based on agreed milestones and with oversight from our board of directors. We provide quarterly financial reports to all investors.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What is the exit strategy?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our primary exit strategy is an acquisition by a larger tech company or strategic partner within 5-7 years. Secondary options include management buyout or eventual IPO. Early exit opportunities may be available for strategic partners.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Building Africa's Tech Future</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        A Kenyan technology company focused on creating innovative solutions 
+                        that solve real African problems through technology.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="vision.html">Company Vision</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="invest.html">Investment</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="cookies.html">Cookie Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for updates on our products and services.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                    <p class="newsletter-note">
+                        We respect your privacy. Unsubscribe at any time.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+                    <p>Registered in Kenya. Company No. ABC123456</p>
+                </div>
+                
+                <div class="footer-bottom-right">
+                    <div class="payment-methods">
+                        <span>We Accept:</span>
+                        <i class="fab fa-cc-mastercard"></i>
+                        <i class="fab fa-cc-visa"></i>
+                        <i class="fab fa-cc-paypal"></i>
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>M-Pesa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Investment Modal -->
+    <div class="investment-modal" id="investmentModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Confirm Your Investment</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="investment-summary">
+                    <div class="summary-item">
+                        <span>Investment Tier:</span>
+                        <strong id="modalTier">Venture Capital</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Amount:</span>
+                        <strong id="modalAmount">KES 1,000,000</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Equity:</span>
+                        <strong id="modalEquity">25%</strong>
+                    </div>
+                    <div class="summary-item">
+                        <span>Projected ROI:</span>
+                        <strong id="modalROI">4.5x in 5 years</strong>
+                    </div>
+                </div>
+                
+                <div class="modal-actions">
+                    <button class="btn-modal-confirm">
+                        <i class="fas fa-lock"></i>
+                        Proceed to Secure Payment
+                    </button>
+                    <button class="btn-modal-cancel" id="modalCancel">
+                        Cancel
+                    </button>
+                </div>
+                
+                <div class="modal-disclaimer">
+                    <p><i class="fas fa-info-circle"></i> By proceeding, you'll be redirected to our secure payment portal. All transactions are encrypted and protected.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="invest.js"></script>
+</body>
+</html>

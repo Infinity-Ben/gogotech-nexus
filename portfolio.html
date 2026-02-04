@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Portfolio - GogoTech Nexus</title>
+    <meta name="description" content="Explore our portfolio of successful projects in cybersecurity, software development, and digital solutions for businesses across Africa.">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="threeCanvas"></canvas>
+    
+    <nav class="company-nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="company-logo">
+                    <span class="logo-icon">G</span>
+                    <div class="logo-text">
+                        <h2>GogoTech Nexus</h2>
+                        <p class="logo-tagline">Proven Success Stories</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="vision.html" class="nav-item">Vision</a>
+                <a href="services.html" class="nav-item">Services</a>
+                <a href="portfolio.html" class="nav-item active">Portfolio</a>
+                <a href="products.html" class="nav-item">Products</a>
+                <a href="projects.html" class="nav-item">Projects</a>
+                <a href="contact.html" class="nav-item">Contact</a>
+                <div class="nav-actions">
+                    <a href="contact.html" class="btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Start Project
+                    </a>
+                </div>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our <span class="gradient-text">Portfolio</span></h1>
+                <p class="subtitle">
+                    Real projects, real results. Explore our successful implementations across 
+                    various industries and see how we've helped businesses thrive.
+                </p>
+                
+                <div class="portfolio-stats">
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>95%</h3>
+                        <p>Client Satisfaction</p>
+                    </div>
+                    <div class="stat">
+                        <h3>25+</h3>
+                        <p>Happy Clients</p>
+                    </div>
+                    <div class="stat">
+                        <h3>3</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter">
+        <div class="container">
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i>
+                    All Projects
+                </button>
+                <button class="filter-btn" data-filter="cybersecurity">
+                    <i class="fas fa-shield-alt"></i>
+                    Cybersecurity
+                </button>
+                <button class="filter-btn" data-filter="development">
+                    <i class="fas fa-code"></i>
+                    Development
+                </button>
+                <button class="filter-btn" data-filter="wifi">
+                    <i class="fas fa-wifi"></i>
+                    Wi-Fi Solutions
+                </button>
+                <button class="filter-btn" data-filter="consulting">
+                    <i class="fas fa-chart-line"></i>
+                    Consulting
+                </button>
+            </div>
+            
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="portfolioSearch" placeholder="Search projects...">
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid-section">
+        <div class="container">
+            <div id="portfolioContainer" class="portfolio-container">
+                <!-- Projects will be loaded dynamically -->
+            </div>
+            
+            <div class="load-more">
+                <button id="loadMoreBtn" class="btn-secondary">
+                    <i class="fas fa-spinner"></i>
+                    Load More Projects
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured <span class="gradient-text">Case Studies</span></h2>
+                <p class="section-subtitle">In-depth look at our most impactful projects</p>
+            </div>
+            
+            <div class="case-studies-grid">
+                <div class="case-study">
+                    <div class="case-image">
+                        <div class="case-category">Cybersecurity</div>
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Bank Security">
+                    </div>
+                    <div class="case-content">
+                        <h3>Secure Banking Platform</h3>
+                        <div class="case-meta">
+                            <span><i class="fas fa-building"></i> Financial Institution</span>
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-clock"></i> 4 Months</span>
+                        </div>
+                        <p class="case-description">
+                            Implemented comprehensive cybersecurity measures for a regional bank, 
+                            including network security, data protection, and employee training.
+                        </p>
+                        
+                        <div class="case-results">
+                            <h4>Results Achieved:</h4>
+                            <div class="results-grid">
+                                <div class="result">
+                                    <i class="fas fa-chart-line"></i>
+                                    <div>
+                                        <h5>99.9%</h5>
+                                        <p>Uptime</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <div>
+                                        <h5>Zero</h5>
+                                        <p>Security Breaches</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-money-bill-wave"></i>
+                                    <div>
+                                        <h5>KES 2M+</h5>
+                                        <p>Cost Savings</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="case-banking.html" class="btn-link">
+                            Read Full Case Study <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="case-study">
+                    <div class="case-image">
+                        <div class="case-category">Wi-Fi Solutions</div>
+                        <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Hotel Wi-Fi">
+                    </div>
+                    <div class="case-content">
+                        <h3>Hotel Chain Wi-Fi Network</h3>
+                        <div class="case-meta">
+                            <span><i class="fas fa-hotel"></i> Hospitality</span>
+                            <span><i class="fas fa-calendar"></i> 2023</span>
+                            <span><i class="fas fa-clock"></i> 2 Months</span>
+                        </div>
+                        <p class="case-description">
+                            Deployed a secure, high-performance Wi-Fi network across 5 hotel locations 
+                            with voucher system and guest management portal.
+                        </p>
+                        
+                        <div class="case-results">
+                            <h4>Results Achieved:</h4>
+                            <div class="results-grid">
+                                <div class="result">
+                                    <i class="fas fa-users"></i>
+                                    <div>
+                                        <h5>5,000+</h5>
+                                        <p>Monthly Users</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-chart-bar"></i>
+                                    <div>
+                                        <h5>30%</h5>
+                                        <p>Revenue Increase</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-star"></i>
+                                    <div>
+                                        <h5>4.8/5</h5>
+                                        <p>Guest Rating</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="case-hotel.html" class="btn-link">
+                            Read Full Case Study <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="case-study">
+                    <div class="case-image">
+                        <div class="case-category">Software Development</div>
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Education System">
+                    </div>
+                    <div class="case-content">
+                        <h3>University Management System</h3>
+                        <div class="case-meta">
+                            <span><i class="fas fa-graduation-cap"></i> Education</span>
+                            <span><i class="fas fa-calendar"></i> 2022</span>
+                            <span><i class="fas fa-clock"></i> 6 Months</span>
+                        </div>
+                        <p class="case-description">
+                            Developed a comprehensive student management system for a university, 
+                            handling admissions, grading, fees, and reporting.
+                        </p>
+                        
+                        <div class="case-results">
+                            <h4>Results Achieved:</h4>
+                            <div class="results-grid">
+                                <div class="result">
+                                    <i class="fas fa-user-graduate"></i>
+                                    <div>
+                                        <h5>10,000+</h5>
+                                        <p>Students Served</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-tachometer-alt"></i>
+                                    <div>
+                                        <h5>70%</h5>
+                                        <p>Efficiency Gain</p>
+                                    </div>
+                                </div>
+                                <div class="result">
+                                    <i class="fas fa-file-alt"></i>
+                                    <div>
+                                        <h5>90%</h5>
+                                        <p>Paperwork Reduced</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <a href="case-university.html" class="btn-link">
+                            Read Full Case Study <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Testimonials -->
+    <section class="portfolio-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2>Client <span class="gradient-text">Testimonials</span></h2>
+                <p class="section-subtitle">What our clients say about working with us</p>
+            </div>
+            
+            <div class="testimonials-slider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="quote">
+                            "Working with GogoTech Nexus was a game-changer for our business. 
+                            Their cybersecurity solutions protected us from potential threats 
+                            and their team was professional throughout."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Client">
+                            </div>
+                            <div class="client-details">
+                                <h4>Michael Karanja</h4>
+                                <p>CEO, TechSolutions Ltd</p>
+                                <div class="client-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="quote">
+                            "The Wi-Fi system they installed at our cafe has become a major 
+                            revenue stream. Customers love the easy payment via M-Pesa and 
+                            the reliable connection."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Client">
+                            </div>
+                            <div class="client-details">
+                                <h4>Sarah Omondi</h4>
+                                <p>Owner, Urban Bistro</p>
+                                <div class="client-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="quote">
+                            "Their development team built our custom CRM system in record time. 
+                            The system has streamlined our sales process and improved team 
+                            productivity by 40%."
+                        </p>
+                        <div class="client-info">
+                            <div class="client-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-1.2.1&auto=format&fit=crop&w=200&q=80" alt="Client">
+                            </div>
+                            <div class="client-details">
+                                <h4>David Mwangi</h4>
+                                <p>Sales Director, Growth Marketing</p>
+                                <div class="client-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="slider-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="slider-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button class="slider-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies We Use -->
+    <section class="technologies">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technologies <span class="gradient-text">We Use</span></h2>
+                <p class="section-subtitle">Our expertise spans across modern technologies and frameworks</p>
+            </div>
+            
+            <div class="tech-grid">
+                <div class="tech-category">
+                    <h3><i class="fas fa-shield-alt"></i> Security</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-fort-awesome"></i>
+                            <span>Firewalls</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-user-shield"></i>
+                            <span>IAM</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-lock"></i>
+                            <span>Encryption</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-search"></i>
+                            <span>Pen Testing</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3><i class="fas fa-code"></i> Frontend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-react"></i>
+                            <span>React</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-vuejs"></i>
+                            <span>Vue.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-angular"></i>
+                            <span>Angular</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-js"></i>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3><i class="fas fa-server"></i> Backend</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-node-js"></i>
+                            <span>Node.js</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-python"></i>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-java"></i>
+                            <span>Java</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>.NET</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-database"></i>
+                            <span>MongoDB</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-fire"></i>
+                            <span>Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-aws"></i>
+                            <span>AWS</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fas fa-cloud"></i>
+                            <span>Azure</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-docker"></i>
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-git-alt"></i>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3><i class="fas fa-mobile-alt"></i> Mobile</h3>
+                    <div class="tech-items">
+                        <div class="tech-item">
+                            <i class="fab fa-react"></i>
+                            <span>React Native</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-android"></i>
+                            <span>Android</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-apple"></i>
+                            <span>iOS</span>
+                        </div>
+                        <div class="tech-item">
+                            <i class="fab fa-flutter"></i>
+                            <span>Flutter</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our <span class="gradient-text">Process</span></h2>
+                <p class="section-subtitle">How we deliver successful projects every time</p>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery & Planning</h3>
+                        <p>We start by understanding your business goals, requirements, and challenges to create a detailed project plan.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Design & Prototyping</h3>
+                        <p>Our design team creates wireframes and prototypes for your review and feedback before development begins.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Development</h3>
+                        <p>Our development team builds your solution with regular updates and transparent communication throughout.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Testing & Quality</h3>
+                        <p>We conduct rigorous testing to ensure your solution works perfectly and meets all requirements.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3>Deployment</h3>
+                        <p>We deploy your solution smoothly and provide training and documentation for your team.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <h3>Support & Maintenance</h3>
+                        <p>We provide ongoing support and maintenance to ensure your solution continues to perform optimally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="portfolio-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Start Your Project?</h2>
+                <p>Let's build something amazing together. Contact us today to discuss your project requirements.</p>
+                
+                <div class="cta-actions">
+                    <a href="contact.html" class="btn-primary btn-lg">
+                        <i class="fas fa-paper-plane"></i>
+                        Start a Project
+                    </a>
+                    <a href="projects.html" class="btn-secondary btn-lg">
+                        <i class="fas fa-eye"></i>
+                        View All Projects
+                    </a>
+                </div>
+                
+                <div class="cta-features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <span>Free Consultation</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-file-contract"></i>
+                        <span>Detailed Proposal</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Confidential</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="company-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">G</span>
+                        <div>
+                            <h3>GogoTech Nexus</h3>
+                            <p>Proven Success Stories</p>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Delivering exceptional technology solutions that drive business growth and innovation.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Infinity-Ben" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://wa.me/+254707065115" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Our Work</h4>
+                    <ul class="footer-links">
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="case-studies.html">Case Studies</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Industries</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Finance</a></li>
+                        <li><a href="#">Healthcare</a></li>
+                        <li><a href="#">Education</a></li>
+                        <li><a href="#">Retail</a></li>
+                        <li><a href="#">Hospitality</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> projects@gogotechnexus.com</li>
+                        <li><i class="fas fa-phone"></i> +254 707 065 115</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Nairobi, Kenya</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> GogoTech Nexus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Project Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal('projectModal')">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="projectModalContent">
+                <!-- Dynamic content -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set current year
+            document.getElementById('currentYear').textContent = new Date().getFullYear();
+            
+            // Initialize portfolio
+            initializePortfolio();
+            
+            // Initialize testimonial slider
+            initializeTestimonialSlider();
+            
+            // Mobile menu
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const navMenu = document.querySelector('.nav-menu');
+            
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                    mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                        ? '<i class="fas fa-times"></i>' 
+                        : '<i class="fas fa-bars"></i>';
+                });
+            }
+        });
+    </script>
+</body>
+</html>
